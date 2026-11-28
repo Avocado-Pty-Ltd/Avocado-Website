@@ -217,6 +217,14 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .session { position: absolute; left: 6%; top: 6%; font-size: 14px; font-weight: 600; color: var(--gold); }
 .sleeve.is-placeholder .session { color: var(--ink); }
 .sleeve.is-case .sleeve-meta.left { max-width: 34ch; }
+/* Waypoint: the big card; type scales with the card so the left half reads full, not sparse */
+@media (min-width: 761px) {
+  .sleeve.is-waypoint { container-type: inline-size; }
+  .sleeve.is-waypoint .sleeve-title { font-size: 10cqi; top: 7%; }
+  .sleeve.is-waypoint .sleeve-meta.bl { max-width: 38cqi; bottom: 6%; font-size: 2.75cqi; line-height: 1.42; }
+  .sleeve.is-waypoint .sleeve-meta b { font-size: 3.4cqi; margin-bottom: .3em; }
+  .sleeve.is-waypoint .session-inline { font-size: 2cqi; margin-bottom: .8em; }
+}
 .case-read { position: absolute; right: 6%; bottom: 8%; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
 
 /* ---------- 4. liner notes ---------- */
