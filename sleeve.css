@@ -217,15 +217,40 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .session { position: absolute; left: 6%; top: 6%; font-size: 14px; font-weight: 600; color: var(--gold); }
 .sleeve.is-placeholder .session { color: var(--ink); }
 .sleeve.is-case .sleeve-meta.left { max-width: 34ch; }
-/* Waypoint: the big card; type scales with the card so the left half reads full, not sparse */
-@media (min-width: 761px) {
-  .sleeve.is-waypoint { container-type: inline-size; }
-  .sleeve.is-waypoint .sleeve-title { font-size: 10cqi; top: 7%; }
-  .sleeve.is-waypoint .sleeve-meta.bl { max-width: 38cqi; bottom: 6%; font-size: 2.75cqi; line-height: 1.42; }
-  .sleeve.is-waypoint .sleeve-meta b { font-size: 3.4cqi; margin-bottom: .3em; }
-  .sleeve.is-waypoint .session-inline { font-size: 2cqi; margin-bottom: .8em; }
-}
 .case-read { position: absolute; right: 6%; bottom: 8%; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+/* Desktop: type scales with each card so the copy reads full, not sparse.
+   Body sizes are clamped so the smaller cards never drop below 15px. */
+@media (min-width: 761px) {
+  .sleeve { container-type: inline-size; }
+  .sleeve .sleeve-meta { line-height: 1.42; }
+  .sleeve .sleeve-meta b { margin-bottom: .3em; }
+  .sleeve .session, .sleeve .session-inline { font-size: clamp(13px, 2cqi, 16px); }
+  .sleeve .session-inline { margin-bottom: .8em; }
+
+  /* AVO 01 LEX Phone: copy in the left half, photo on the right */
+  .sleeve.is-black .sleeve-title { font-size: 11cqi; }
+  .sleeve.is-black .sleeve-meta { max-width: 38cqi; font-size: clamp(15px, 2.75cqi, 23px); }
+  .sleeve.is-black .sleeve-meta b { font-size: clamp(17px, 3.4cqi, 28px); }
+
+  /* AVO 02 Call Concierge and AVO 03 case study: the smaller gold cards */
+  .sleeve.is-field .sleeve-title { font-size: 11.5cqi; }
+  .sleeve.is-field .sleeve-meta { max-width: 44cqi; font-size: clamp(15px, 3.6cqi, 22px); }
+  .sleeve.is-field .sleeve-meta b { font-size: clamp(17px, 4.4cqi, 27px); }
+  .sleeve.is-case .sleeve-title { font-size: 10cqi; bottom: 18%; }
+  .sleeve.is-case .sleeve-meta.left { max-width: 80cqi; }
+  .case-read { font-size: clamp(15px, 3cqi, 19px); left: 6%; right: auto; bottom: 8%; }
+  @media (max-width: 1100px) { .cc-mark { top: 20%; width: 34%; } }
+
+  /* AVO 04 LEX Waypoint */
+  .sleeve.is-waypoint .sleeve-title { font-size: 10cqi; top: 7%; }
+  .sleeve.is-waypoint .sleeve-meta.bl { max-width: 38cqi; bottom: 6%; font-size: clamp(15px, 2.75cqi, 23px); }
+  .sleeve.is-waypoint .sleeve-meta b { font-size: clamp(17px, 3.4cqi, 28px); }
+
+  /* AVO 05 SocialReels: wide 16:9 card, video on the right */
+  .sleeve:nth-child(5) .sleeve-title { font-size: 8.5cqi; }
+  .sleeve:nth-child(5) .sleeve-meta.bl { max-width: 44cqi; font-size: clamp(15px, 2.4cqi, 23px); }
+  .sleeve:nth-child(5) .sleeve-meta b { font-size: clamp(17px, 3cqi, 28px); }
+}
 
 /* ---------- 4. liner notes ---------- */
 .notes { background: var(--ink); color: var(--gold); padding: var(--section) var(--edge); overflow: hidden; }
