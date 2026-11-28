@@ -306,6 +306,7 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .hero-title { font-size: clamp(56px, 16vw, 88px); margin-bottom: 32px; }
   .sleeves { grid-template-columns: 1fr; }
   .sleeve:nth-child(n) { grid-column: 1; aspect-ratio: 1 / 1; }
+  .sleeve.is-waypoint { order: -1; }
   .sleeve-title { font-size: clamp(32px, 9.5vw, 48px); }
   .sleeve-meta { max-width: 44%; font-size: 14px; }
   .sleeve-meta b { font-size: 15px; }
