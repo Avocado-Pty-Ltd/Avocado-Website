@@ -239,7 +239,10 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .sleeve.is-case .sleeve-title { font-size: 10cqi; bottom: 18%; }
   .sleeve.is-case .sleeve-meta.left { max-width: 80cqi; }
   .case-read { font-size: clamp(15px, 3cqi, 19px); left: 6%; right: auto; bottom: 8%; }
-  @media (max-width: 1100px) { .cc-mark { top: 20%; width: 34%; } }
+  @media (max-width: 1100px) {
+    .cc-mark { top: 20%; width: 34%; }
+    .sleeve:nth-child(5) { grid-column: 1 / -1; }
+  }
 
   /* AVO 04 LEX Waypoint */
   .sleeve.is-waypoint .sleeve-title { font-size: 10cqi; top: 7%; }
@@ -354,6 +357,8 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .sleeve .crop-r { height: 62%; width: 44%; }
   .sleeve .crop-tr2, .sleeve .crop-br2 { width: 40%; }
   .sleeve-meta.bl { max-width: 52%; }
+  .sleeve:nth-child(5) { aspect-ratio: 4 / 5; }
+  .sleeve:nth-child(5) .sleeve-meta.bl { max-width: 48%; }
   .field-row { grid-template-columns: 1fr; }
   .foot-top { grid-template-columns: 1fr; }
 }
