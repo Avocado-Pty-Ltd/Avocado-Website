@@ -1,3 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <polygon points="50,5 95,90 5,90" fill="#9ACD32"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 -1 50 50" fill="#caa75c"><defs><mask id="a" maskUnits="userSpaceOnUse" x="1" y="-1" width="50" height="50"><rect x="1" y="-1" width="50" height="50" fill="#fff"/><path fill-rule="evenodd" fill="#000" d="M4 44H48L32.29 4H19.71Z M8.401 41L21.755 7H30.245L43.599 41Z"/></mask><mask id="v" maskUnits="userSpaceOnUse" x="1" y="-1" width="50" height="50"><rect x="1" y="-1" width="50" height="50" fill="#fff"/><polygon points="4,4 48,4 31.07,44 20.92,44" fill="#000"/></mask></defs><g mask="url(#a)"><polygon points="4,4 48,4 31.07,44 20.92,44"/></g><g mask="url(#v)"><path fill-rule="evenodd" d="M4 44H48L32.29 4H19.71Z M8.401 41L21.755 7H30.245L43.599 41Z"/></g></svg>
