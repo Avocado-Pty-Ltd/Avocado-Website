@@ -196,7 +196,10 @@
         </figure>
       </div>
 
-      <form class="form on-ink" id="project-form" novalidate>
+      <form class="form on-ink" id="project-form" name="project" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="project" />
+        <input type="hidden" name="source" value="homepage" />
+        <p class="sr-only" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
         <div class="form-body">
           <h3>Tell us about it</h3>
           <p>Four questions. A person from the studio reads every one.</p>

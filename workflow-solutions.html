@@ -30,214 +30,176 @@
     <link rel="manifest" href="site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="tokens.css">
-    <link rel="stylesheet" href="subpage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sleeve.css">
+    <link rel="stylesheet" href="legal.css">
+    <link rel="stylesheet" href="service.css">
+    <meta name="theme-color" content="#caa75c">
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="e9VsBucyXJGXh0kRGW+IGA" async></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wordmark" viewBox="4 0 329.38 48"><polygon points="4.00,44.00 48.00,44.00 32.29,4.00 19.71,4.00"/><polygon points="46.79,4.00 90.79,4.00 73.86,44.00 63.71,44.00"/><circle cx="115.98" cy="24" r="21"/><path d="M182.18 4H168.98A22.00 20 0 0 0 168.98 44H182.18Z"/><polygon points="192.18,44.00 236.18,44.00 220.47,4.00 207.90,4.00"/><path d="M246.18 4H259.38A22.00 20 0 0 1 259.38 44H246.18Z"/><circle cx="312.38" cy="24" r="21"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+  </svg>
 
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <nav class="nav-inner">
-                <a href="index.html" class="logo">
-                    <img src="avocado-logo-wordmark.svg" alt="Avocado" height="40">
-                </a>
-                <ul class="nav-links">
-                    <li><a href="index.html#services">Services</a></li>
-                    <li><a href="index.html#products">Products</a></li>
-                    <li><a href="index.html#why-us">Why Us</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
-                </ul>
-                <a href="#" class="nav-cta" data-audit-trigger>Book a free audit</a>
-            </nav>
-        </div>
+  <div class="legal-top">
+    <header class="site-head">
+      <a class="wordmark" href="index.html" aria-label="Avocado Digital home"><svg viewBox="0 0 329.38 48" role="img" aria-hidden="true"><use href="#wordmark"/></svg></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#build" class="hide-md">What we build</a>
+        <a href="index.html#sessions" class="hide-md">Work</a>
+        <a href="index.html#notes" class="hide-md">How we work</a>
+        <a href="index.html#start" class="nav-cta">Start a project</a>
+      </nav>
     </header>
+    <section class="svc-hero" aria-labelledby="svc-title">
+      <div>
+        <h1 id="svc-title" class="display">Workflow Solutions</h1>
+        <p class="lede">Stop copying data between systems. Stop chasing information across spreadsheets. We connect your tools and build automated workflows that save you hours every week—so you can focus on running your business.</p>
+        <a class="btn" href="index.html#start">Start a project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <aside class="svc-included on-ink" aria-labelledby="included-title">
+        <h2 id="included-title">What's included</h2>
+        <ul>
+          <li>Discovery and mapping</li>
+          <li>Custom web, iOS and Android apps</li>
+          <li>Integration and migration</li>
+          <li>Ongoing care</li>
+        </ul>
+        <p>Small, senior engagements. The people you meet build it.</p>
+      </aside>
+    </section>
+  </div>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="hero-bg">
-            <div class="hero-orb hero-orb-1"></div>
-            <div class="hero-orb hero-orb-2"></div>
+  <main id="main">
+    <section class="svc-section paper" aria-labelledby="how-much-time-does-your-team-spend-on-tasks-a-co">
+      <div class="svc-split">
+        <h2 id="how-much-time-does-your-team-spend-on-tasks-a-co" class="display">How much time does your team spend on tasks a computer should handle?</h2>
+        <div class="svc-copy">
+          <p>Moving customer details from your website into your CRM. Copying invoice data into your accounting software. Sending the same follow-up emails manually, over and over. Chasing down information that lives in three different places.</p>
+          <p>It's not glamorous work—but it adds up. Hours every week. Mistakes that slip through. Staff who are busy but not productive. And the nagging feeling that there has to be a better way.</p>
+          <p class="punch">There is.</p>
         </div>
-        <div class="container hero-content">
-            <div class="hero-badge">The Engine</div>
-            <h1>Workflow <span>Solutions</span></h1>
-            <p class="hero-subtitle">Stop copying data between systems. Stop chasing information across spreadsheets. We connect your tools and build automated workflows that save you hours every week—so you can focus on running your business.</p>
-            <a href="#" class="btn btn-primary" data-audit-trigger>Book a free tech audit <span class="arrow">→</span></a>
+      </div>
+    </section>
+    <section class="svc-section ink" aria-labelledby="we-connect-your-systems-so-they-talk-to-each-oth">
+      <div class="svc-split">
+        <h2 id="we-connect-your-systems-so-they-talk-to-each-oth" class="display">We connect your systems so they talk to each other—automatically.</h2>
+        <div class="svc-copy">
+          <p>Your CRM, your accounting software, your booking system, your email platform, your invoicing tool—most of these can be linked together. When a new customer signs up, their details flow through automatically. When a job is completed, the invoice gets created. When a payment lands, your records update themselves.</p>
+          <p>This isn't science fiction. It's workflow automation—and it's more accessible than you think.</p>
+          <ul class="svc-ticks">
+            <li>Eliminate double-entry and copy-paste tasks</li>
+            <li>Reduce errors from manual data handling</li>
+            <li>Free up your team for work that actually needs a human touch</li>
+            <li>Give you a clearer picture of your business without chasing reports</li>
+          </ul>
         </div>
+      </div>
+    </section>
+    <section class="svc-section paper" aria-labelledby="how-it-works-in-plain-english">
+      <div class="svc-head">
+        <h2 id="how-it-works-in-plain-english" class="display">How It Works (In Plain English)</h2>
+        
+      </div>
+      <ol class="svc-steps">
+        <li><span class="n">01</span><h3>We map your current processes</h3><p>We look at how information moves through your business today—where it starts, where it needs to go, and where the bottlenecks or manual steps slow things down.</p></li>
+        <li><span class="n">02</span><h3>We design the automations</h3><p>We identify which tasks can be automated and how your systems can be connected. You'll see exactly what we're proposing before anything gets built.</p></li>
+        <li><span class="n">03</span><h3>We build and test</h3><p>We set up the integrations and workflows, test them thoroughly, and make sure everything works reliably.</p></li>
+        <li><span class="n">04</span><h3>We hand it over—with support</h3><p>You get workflows that run in the background, saving time every day. And if something needs adjusting, we're here to help.</p></li>
+      </ol>
+    </section>
+    <section class="svc-section ink" aria-labelledby="see-what-s-possible">
+      <div class="svc-head">
+        <h2 id="see-what-s-possible" class="display">See what's possible</h2>
+        
+      </div>
+      <div class="svc-cols" style="--cols: 3">
+        <div>
+          <h3>From enquiry to invoice—hands-free</h3>
+          <p>A new lead fills out your website form. Their details are added to your CRM automatically. A welcome email goes out. When they become a customer, the invoice is created in your accounting software. You didn't touch a keyboard.</p>
+        </div>
+        <div>
+          <h3>No more chasing job updates</h3>
+          <p>When your team marks a job complete in your scheduling tool, your customer gets notified, your records update, and the next step triggers automatically.</p>
+        </div>
+        <div>
+          <h3>Weekly reports that write themselves</h3>
+          <p>Instead of pulling numbers from five different places, you get a summary delivered to your inbox every Monday morning—accurate, up-to-date, and automatic.</p>
+        </div>
+      </div>
+    </section>
+    <section class="svc-section paper" aria-labelledby="why-automation-matters">
+      <div class="svc-head">
+        <h2 id="why-automation-matters" class="display">Why automation matters</h2>
+        
+      </div>
+      <div class="svc-cols" style="--cols: 4">
+        <div>
+          <h3>Save hours, not minutes</h3>
+          <p>Small automations compound into serious time savings across your week.</p>
+        </div>
+        <div>
+          <h3>Fewer errors, less stress</h3>
+          <p>When data moves automatically, there's no room for copy-paste mistakes.</p>
+        </div>
+        <div>
+          <h3>Works with your tools</h3>
+          <p>We connect your existing software—Xero, MYOB, HubSpot, Google Workspace, and hundreds more.</p>
+        </div>
+        <div>
+          <h3>Built for Australia</h3>
+          <p>Local integrations, local compliance, realistic budgets.</p>
+        </div>
+      </div>
     </section>
 
-    <!-- Problem -->
-    <section class="section-white">
-        <div class="container content-block">
-            <span class="section-label">The Problem</span>
-            <h2 class="section-title">How much time does your team spend on tasks a computer should handle?</h2>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Moving customer details from your website into your CRM. Copying invoice data into your accounting software. Sending the same follow-up emails manually, over and over. Chasing down information that lives in three different places.</p>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 1.5rem;">It's not glamorous work—but it adds up. Hours every week. Mistakes that slip through. Staff who are busy but not productive. And the nagging feeling that there has to be a better way.</p>
-            <p style="font-weight: 700; color: var(--text-primary); font-size: 1.25rem;">There is.</p>
+    <section class="svc-cta" aria-labelledby="cta-title">
+      <h2 id="cta-title" class="display">Still copying data between systems?</h2>
+      <div>
+        <p>There's a better way. We'll look at how your business runs today and show you where automation can save real time. No jargon, no obligation—just practical ideas you can act on.</p>
+        <a class="btn" href="index.html#start">Start a project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="contact-lines">
+          <a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a>
+          <a href="tel:+61363588887">03 6358 8887</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Solution -->
-    <section class="section-secondary">
-        <div class="container content-block">
-            <span class="section-label">What We Do</span>
-            <h2 class="section-title">We connect your systems so they talk to each other—automatically.</h2>
-            <p style="font-size: 1.125rem; color: var(--text-secondary);">Your CRM, your accounting software, your booking system, your email platform, your invoicing tool—most of these can be linked together. When a new customer signs up, their details flow through automatically. When a job is completed, the invoice gets created. When a payment lands, your records update themselves.</p>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-top: 1.5rem;">This isn't science fiction. It's workflow automation—and it's more accessible than you think.</p>
+  <footer class="site-foot on-ink">
+    <div class="foot-top">
+      <div>
+        <svg viewBox="0 0 329.38 48" role="img" aria-label="Avocado Digital"><use href="#wordmark"/></svg>
+        <p>Bespoke software, designed, built and run in Melbourne since 2021.</p>
+      </div>
+      <div class="foot-col"><h4>Services</h4><ul>
+        <li><a href="workflow-solutions.html">Workflow Solutions</a></li>
+        <li><a href="curated-tech.html">Curated Technology</a></li>
+        <li><a href="strategy-consulting.html">Strategy Consulting</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Products</h4><ul>
+        <li><a href="https://lexphone.com.au/" target="_blank" rel="noopener">LEX Phone</a></li>
+        <li><a href="callconcierge.html">Call Concierge</a></li>
+        <li><a href="https://socialreels.ai" target="_blank" rel="noopener">SocialReels</a></li>
+        <li><a href="https://lexwaypoint.com.au/">LEX Waypoint</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Studio</h4><ul>
+        <li><a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a></li>
+        <li><a href="tel:+61363588887">03 6358 8887</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms-of-service.html">Terms</a></li>
+        <li><a href="data-residency.html">Data residency</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-legal">
+      <span>© <span id="year">2026</span> Avocado Pty Ltd · ACN 652 199 687 · ABN 81 652 199 687</span>
+      <span>Made in Australia</span>
+    </div>
+  </footer>
 
-            <ul class="check-list">
-                <li>Eliminate double-entry and copy-paste tasks</li>
-                <li>Reduce errors from manual data handling</li>
-                <li>Free up your team for work that actually needs a human touch</li>
-                <li>Give you a clearer picture of your business without chasing reports</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Process -->
-    <section class="section-white">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 4rem;">
-                <span class="section-label">The Process</span>
-                <h2 class="section-title">How It Works (In Plain English)</h2>
-            </div>
-
-            <div class="grid-4">
-                <div class="card-step">
-                    <div class="step-number">1</div>
-                    <h3>We map your current processes</h3>
-                    <p>We look at how information moves through your business today—where it starts, where it needs to go, and where the bottlenecks or manual steps slow things down.</p>
-                </div>
-                <div class="card-step">
-                    <div class="step-number">2</div>
-                    <h3>We design the automations</h3>
-                    <p>We identify which tasks can be automated and how your systems can be connected. You'll see exactly what we're proposing before anything gets built.</p>
-                </div>
-                <div class="card-step">
-                    <div class="step-number">3</div>
-                    <h3>We build and test</h3>
-                    <p>We set up the integrations and workflows, test them thoroughly, and make sure everything works reliably.</p>
-                </div>
-                <div class="card-step">
-                    <div class="step-number">4</div>
-                    <h3>We hand it over—with support</h3>
-                    <p>You get workflows that run in the background, saving time every day. And if something needs adjusting, we're here to help.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Examples -->
-    <section class="section-secondary">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 4rem;">
-                <span class="section-label">Real Examples</span>
-                <h2 class="section-title">See what's possible</h2>
-            </div>
-
-            <div class="grid-3">
-                <div class="card">
-                    <h3>From enquiry to invoice—hands-free</h3>
-                    <p>A new lead fills out your website form. Their details are added to your CRM automatically. A welcome email goes out. When they become a customer, the invoice is created in your accounting software. You didn't touch a keyboard.</p>
-                </div>
-                <div class="card">
-                    <h3>No more chasing job updates</h3>
-                    <p>When your team marks a job complete in your scheduling tool, your customer gets notified, your records update, and the next step triggers automatically.</p>
-                </div>
-                <div class="card">
-                    <h3>Weekly reports that write themselves</h3>
-                    <p>Instead of pulling numbers from five different places, you get a summary delivered to your inbox every Monday morning—accurate, up-to-date, and automatic.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Benefits -->
-    <section class="section-white">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 3rem;">
-                <span class="section-label">The Benefits</span>
-                <h2 class="section-title">Why automation matters</h2>
-            </div>
-
-            <div class="grid-4">
-                <div class="benefit-card">
-                    <h4>Save hours, not minutes</h4>
-                    <p>Small automations compound into serious time savings across your week.</p>
-                </div>
-                <div class="benefit-card">
-                    <h4>Fewer errors, less stress</h4>
-                    <p>When data moves automatically, there's no room for copy-paste mistakes.</p>
-                </div>
-                <div class="benefit-card">
-                    <h4>Works with your tools</h4>
-                    <p>We connect your existing software—Xero, MYOB, HubSpot, Google Workspace, and hundreds more.</p>
-                </div>
-                <div class="benefit-card">
-                    <h4>Built for Australia</h4>
-                    <p>Local integrations, local compliance, realistic budgets.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section-navy" id="contact">
-        <div class="hero-bg">
-            <div class="hero-orb hero-orb-1" style="opacity: 0.2;"></div>
-        </div>
-        <div class="container content-block" style="text-align: center; position: relative; z-index: 10;">
-            <h2 class="section-title" style="color: white;">Still copying data between systems?</h2>
-            <p style="font-size: 1.25rem; color: var(--text-tertiary); margin-bottom: 2.5rem;">There's a better way. We'll look at how your business runs today and show you where automation can save real time. No jargon, no obligation—just practical ideas you can act on.</p>
-            <a href="#" class="btn btn-primary" data-audit-trigger>Book a free tech audit <span class="arrow">→</span></a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <a href="index.html" class="logo" style="margin-bottom: 1rem; display: inline-flex;">
-                        <img src="avocado-logo-wordmark.svg" alt="Avocado" height="40">
-                    </a>
-                    <p style="color: var(--text-tertiary); font-size: 0.9rem; max-width: 300px; line-height: 1.7;">Helping Australian small businesses grow smarter with technology solutions that actually work.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="strategy-consulting.html">Strategy Consulting</a></li>
-                        <li><a href="workflow-solutions.html">Workflow Solutions</a></li>
-                        <li><a href="curated-tech.html">Curated Tech Products</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="callconcierge.html">CallConcierge</a></li>
-                        <li><a href="index.html#products">Business Templates</a></li>
-                        <li><a href="index.html#products">Growth Guides</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="index.html#why-us">About Us</a></li>
-                        <li><a href="index.html#testimonials">Client Stories</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
-                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
-                <p style="font-size: 0.875rem; color: var(--text-tertiary);">&copy; 2026 Avocado Pty Ltd. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="audit-modal.js" defer></script>
+  <script src="sleeve.js" defer></script>
 </body>
 </html>

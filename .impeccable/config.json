@@ -101,6 +101,33 @@
         ],
         "createdAt": "2026-11-28T08:53:47.313Z",
         "reason": "user confirmed: user accepted the Broadsheet variant (six-column newsprint rules) in an Impeccable live session on 2026-11-28"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "workflow-solutions.html"
+        ],
+        "createdAt": "2026-11-28T10:29:14.786Z",
+        "reason": "agent decision, not user confirmed: false positive; svc-section uses clamp() padding of 88-168px and ruled columns have 22px padding-top, verified in the browser"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "curated-tech.html"
+        ],
+        "createdAt": "2026-11-28T10:29:14.808Z",
+        "reason": "agent decision, not user confirmed: false positive; svc-section uses clamp() padding of 88-168px and ruled columns have 22px padding-top, verified in the browser"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "strategy-consulting.html"
+        ],
+        "createdAt": "2026-11-28T10:29:14.830Z",
+        "reason": "agent decision, not user confirmed: false positive; svc-section uses clamp() padding of 88-168px and ruled columns have 22px padding-top, verified in the browser"
       }
     ]
   }

@@ -37,8 +37,10 @@
     }, { threshold: 0.2 }).observe(v);
   });
 
-  // Project enquiry: posts to the studio's existing Google Sheets endpoint.
-  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxH3ufXbJid0j20ZjRH8mbwXt_8VUg36YyNMAHYvnA6_170EzmKKT11e3C9yot_HC9JDw/exec';
+  // Project enquiry: submitted to Netlify Forms (email notifications are
+  // configured in the Netlify dashboard), with a copy to the studio's
+  // existing Google Sheets endpoint.
+  var SHEETS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxH3ufXbJid0j20ZjRH8mbwXt_8VUg36YyNMAHYvnA6_170EzmKKT11e3C9yot_HC9JDw/exec';
   var form = document.getElementById('project-form');
   if (!form) return;
   var status = form.querySelector('.form-status');
@@ -53,36 +55,45 @@
     });
     if (firstBad) {
       status.textContent = firstBad.type === 'email' && firstBad.value
-        ? 'That email address doesn’t look right. Check it and send again.'
+        ? 'That email address doesn\u2019t look right. Check it and send again.'
         : 'Please fill in every field so we can reply properly.';
       status.classList.add('is-error');
       firstBad.focus();
       return;
     }
 
-    var data = {
-      form_type: 'project',
-      name: form.elements['name'].value.trim(),
-      email: form.elements['email'].value.trim(),
-      business_size: form.elements['business_size'].value,
-      manual_tasks: form.elements['manual_tasks'].value.trim(),
-      tech_stack: '',
-      tech_budget: '',
-      source: 'homepage'
-    };
-
+    var fields = new FormData(form);
     submit.disabled = true;
-    status.textContent = 'Sending…';
+    status.textContent = 'Sending\u2026';
 
-    fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) })
-      .then(function () {
+    // Copy to Google Sheets: best effort, never blocks the visitor.
+    try {
+      fetch(SHEETS_ENDPOINT, { method: 'POST', mode: 'no-cors', body: JSON.stringify({
+        form_type: 'project',
+        name: fields.get('name'),
+        email: fields.get('email'),
+        business_size: fields.get('business_size'),
+        manual_tasks: fields.get('manual_tasks'),
+        tech_stack: '',
+        tech_budget: '',
+        source: 'homepage'
+      }) }).catch(function () {});
+    } catch (err) {}
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(fields).toString()
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         form.classList.add('is-sent');
         var done = form.querySelector('.form-done');
         if (done) done.focus();
       })
       .catch(function () {
         submit.disabled = false;
-        status.textContent = 'That didn’t send. Email hello@avocadodigital.com.au instead and we’ll pick it up.';
+        status.textContent = 'That didn\u2019t send. Email hello@avocadodigital.com.au instead and we\u2019ll pick it up.';
         status.classList.add('is-error');
       });
   });

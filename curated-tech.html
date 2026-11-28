@@ -30,250 +30,200 @@
     <link rel="manifest" href="site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="tokens.css">
-    <link rel="stylesheet" href="subpage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sleeve.css">
+    <link rel="stylesheet" href="legal.css">
+    <link rel="stylesheet" href="service.css">
+    <meta name="theme-color" content="#caa75c">
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="e9VsBucyXJGXh0kRGW+IGA" async></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wordmark" viewBox="4 0 329.38 48"><polygon points="4.00,44.00 48.00,44.00 32.29,4.00 19.71,4.00"/><polygon points="46.79,4.00 90.79,4.00 73.86,44.00 63.71,44.00"/><circle cx="115.98" cy="24" r="21"/><path d="M182.18 4H168.98A22.00 20 0 0 0 168.98 44H182.18Z"/><polygon points="192.18,44.00 236.18,44.00 220.47,4.00 207.90,4.00"/><path d="M246.18 4H259.38A22.00 20 0 0 1 259.38 44H246.18Z"/><circle cx="312.38" cy="24" r="21"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+  </svg>
 
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <nav class="nav-inner">
-                <a href="index.html" class="logo">
-                    <img src="avocado-logo-wordmark.svg" alt="Avocado" height="40">
-                </a>
-                <ul class="nav-links">
-                    <li><a href="index.html#services">Services</a></li>
-                    <li><a href="index.html#products">Products</a></li>
-                    <li><a href="index.html#why-us">Why Us</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
-                </ul>
-                <a href="#" class="nav-cta" data-audit-trigger>Book a free audit</a>
-            </nav>
-        </div>
+  <div class="legal-top">
+    <header class="site-head">
+      <a class="wordmark" href="index.html" aria-label="Avocado Digital home"><svg viewBox="0 0 329.38 48" role="img" aria-hidden="true"><use href="#wordmark"/></svg></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#build" class="hide-md">What we build</a>
+        <a href="index.html#sessions" class="hide-md">Work</a>
+        <a href="index.html#notes" class="hide-md">How we work</a>
+        <a href="index.html#start" class="nav-cta">Start a project</a>
+      </nav>
     </header>
+    <section class="svc-hero" aria-labelledby="svc-title">
+      <div>
+        <h1 id="svc-title" class="display">Curated Tech Products</h1>
+        <p class="lede">Stop guessing what to buy. We supply and set up tried-and-tested hardware and software specifically chosen for Australian small businesses—so you get the right tools, configured properly, from day one.</p>
+        <a class="btn" href="index.html#start">Start a project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <aside class="svc-included on-ink" aria-labelledby="included-title">
+        <h2 id="included-title">What's included</h2>
+        <ul>
+          <li>Stack audit</li>
+          <li>Vendor selection</li>
+          <li>Implementation</li>
+          <li>Quarterly reviews</li>
+        </ul>
+        <p>Small, senior engagements. The people you meet build it.</p>
+      </aside>
+    </section>
+  </div>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="hero-bg">
-            <div class="hero-orb hero-orb-1"></div>
-            <div class="hero-orb hero-orb-2"></div>
+  <main id="main">
+    <section class="svc-section paper" aria-labelledby="buying-technology-for-your-business-shouldn-t-fe">
+      <div class="svc-split">
+        <h2 id="buying-technology-for-your-business-shouldn-t-fe" class="display">Buying technology for your business shouldn't feel like a gamble.</h2>
+        <div class="svc-copy">
+          <p>You've been there. Standing in a store (or scrolling online) wondering if this laptop is powerful enough, whether that software is overkill, or if the "business" version is worth the extra cost. You ask around, get conflicting advice, and eventually just pick something—hoping it works out.</p>
+          <p>Sometimes it does. Sometimes you're stuck with equipment that doesn't quite fit, software that nobody uses properly, or subscriptions you forgot you were paying for.</p>
+          <p class="punch">There's a better way.</p>
         </div>
-        <div class="container hero-content">
-            <div class="hero-badge">The Tools</div>
-            <h1>Curated Tech <span>Products</span></h1>
-            <p class="hero-subtitle">Stop guessing what to buy. We supply and set up tried-and-tested hardware and software specifically chosen for Australian small businesses—so you get the right tools, configured properly, from day one.</p>
-            <a href="#" class="btn btn-primary" data-audit-trigger>Book a free tech audit <span class="arrow">→</span></a>
+      </div>
+    </section>
+    <section class="svc-section ink" aria-labelledby="we-take-the-guesswork-out-of-technology-purchase">
+      <div class="svc-head">
+        <h2 id="we-take-the-guesswork-out-of-technology-purchase" class="display">We take the guesswork out of technology purchases.</h2>
+        <div><p>We've tested the options. We know what works for Australian small businesses—what's reliable, what's good value, what integrates properly with the tools you're already using, and what's actually supported locally when something goes wrong.</p></div>
+      </div>
+      <div class="svc-cols" style="--cols: 3">
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          <h3>Hardware</h3>
+          <p>Laptops, desktops, networking gear, peripherals. Configured and ready to use.</p>
         </div>
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+          <h3>Software</h3>
+          <p>Productivity tools, security solutions, industry-specific applications. Licensed, installed, and set up for your team.</p>
+        </div>
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+          <h3>Cloud Services</h3>
+          <p>Email, storage, backups, collaboration tools. Connected and configured properly from the start.</p>
+        </div>
+      </div>
+    </section>
+    <section class="svc-section paper" aria-labelledby="not-every-product-is-right-for-every-business">
+      <div class="svc-split">
+        <h2 id="not-every-product-is-right-for-every-business" class="display">Not every product is right for every business.</h2>
+        <div class="svc-copy">
+          <p>The tech world is full of options—some brilliant, some overpriced, some designed for enterprises with IT departments, some barely supported in Australia. We've done the filtering for you.</p>
+          <p>Our recommendations are based on:</p>
+          <ul class="svc-ticks">
+            <li><strong>Reliability</strong> — Products that don't fail when you need them most.</li>
+            <li><strong>Value</strong> — The right investment for your size and stage, not the flashiest option.</li>
+            <li><strong>Local support</strong> — Brands and vendors that actually help when something goes wrong in Australia.</li>
+            <li><strong>Compatibility</strong> — Tools that work together, not against each other.</li>
+            <li><strong>Longevity</strong> — Technology that won't need replacing in 18 months.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="svc-section ink" aria-labelledby="how-it-works">
+      <div class="svc-head">
+        <h2 id="how-it-works" class="display">How It Works</h2>
+        
+      </div>
+      <ol class="svc-steps">
+        <li><span class="n">01</span><h3>We understand your needs</h3><p>What does your team actually do day-to-day? What's frustrating them? What's holding your business back? We start with the business problem, not the product catalogue.</p></li>
+        <li><span class="n">02</span><h3>We recommend the right fit</h3><p>Based on your needs and budget, we suggest specific products—and explain why they're right for you in plain terms.</p></li>
+        <li><span class="n">03</span><h3>We supply and set up</h3><p>We procure the hardware and software, configure everything to work together, and deliver it ready to use. No boxes of equipment sitting in your office waiting for "someone" to set them up.</p></li>
+        <li><span class="n">04</span><h3>We support the transition</h3><p>We make sure your team knows how to use the new tools, and we're here if questions come up in the first few weeks.</p></li>
+      </ol>
+    </section>
+    <section class="svc-section paper" aria-labelledby="see-what-s-possible">
+      <div class="svc-head">
+        <h2 id="see-what-s-possible" class="display">See what's possible</h2>
+        
+      </div>
+      <div class="svc-cols" style="--cols: 3">
+        <div>
+          <h3>New team member? Sorted.</h3>
+          <p>A configured laptop, email account, software access, and security settings—ready for their first day, not their second week.</p>
+        </div>
+        <div>
+          <h3>Office upgrade without the headache.</h3>
+          <p>New machines, migrated files, connected printers, working Wi-Fi. We handle the transition so your team doesn't lose a day.</p>
+        </div>
+        <div>
+          <h3>Finally, a backup system you can trust.</h3>
+          <p>Automatic cloud backups configured properly, tested, and monitored. Because "I thought it was backing up" isn't a business continuity plan.</p>
+        </div>
+      </div>
+    </section>
+    <section class="svc-section ink" aria-labelledby="why-work-with-us">
+      <div class="svc-head">
+        <h2 id="why-work-with-us" class="display">Why work with us</h2>
+        
+      </div>
+      <div class="svc-cols" style="--cols: 4">
+        <div>
+          <h3>Skip the research spiral</h3>
+          <p>We've already tested what works for businesses like yours.</p>
+        </div>
+        <div>
+          <h3>Ready to use, not unbox</h3>
+          <p>Everything configured and working before it reaches your desk.</p>
+        </div>
+        <div>
+          <h3>Australian-first</h3>
+          <p>Local support, local compliance, local pricing realities.</p>
+        </div>
+        <div>
+          <h3>No upselling</h3>
+          <p>We recommend what's right for you, not what earns us the biggest margin.</p>
+        </div>
+      </div>
     </section>
 
-    <!-- Problem -->
-    <section class="section-white">
-        <div class="container content-block">
-            <span class="section-label">The Problem</span>
-            <h2 class="section-title">Buying technology for your business shouldn't feel like a gamble.</h2>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 1.5rem;">You've been there. Standing in a store (or scrolling online) wondering if this laptop is powerful enough, whether that software is overkill, or if the "business" version is worth the extra cost. You ask around, get conflicting advice, and eventually just pick something—hoping it works out.</p>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Sometimes it does. Sometimes you're stuck with equipment that doesn't quite fit, software that nobody uses properly, or subscriptions you forgot you were paying for.</p>
-            <p style="font-weight: 700; color: var(--text-primary); font-size: 1.25rem;">There's a better way.</p>
+    <section class="svc-cta" aria-labelledby="cta-title">
+      <h2 id="cta-title" class="display">Tired of buying tech that doesn't quite work?</h2>
+      <div>
+        <p>Let us handle it. Tell us what's frustrating you or holding you back, and we'll recommend the right tools for your business. No pressure, no jargon—just practical advice from people who've seen what works.</p>
+        <a class="btn" href="index.html#start">Start a project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="contact-lines">
+          <a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a>
+          <a href="tel:+61363588887">03 6358 8887</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- What We Do -->
-    <section class="section-secondary">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 4rem;">
-                <span class="section-label">What We Do</span>
-                <h2 class="section-title">We take the guesswork out of technology purchases.</h2>
-                <p style="font-size: 1.125rem; color: var(--text-secondary);">We've tested the options. We know what works for Australian small businesses—what's reliable, what's good value, what integrates properly with the tools you're already using, and what's actually supported locally when something goes wrong.</p>
-            </div>
+  <footer class="site-foot on-ink">
+    <div class="foot-top">
+      <div>
+        <svg viewBox="0 0 329.38 48" role="img" aria-label="Avocado Digital"><use href="#wordmark"/></svg>
+        <p>Bespoke software, designed, built and run in Melbourne since 2021.</p>
+      </div>
+      <div class="foot-col"><h4>Services</h4><ul>
+        <li><a href="workflow-solutions.html">Workflow Solutions</a></li>
+        <li><a href="curated-tech.html">Curated Technology</a></li>
+        <li><a href="strategy-consulting.html">Strategy Consulting</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Products</h4><ul>
+        <li><a href="https://lexphone.com.au/" target="_blank" rel="noopener">LEX Phone</a></li>
+        <li><a href="callconcierge.html">Call Concierge</a></li>
+        <li><a href="https://socialreels.ai" target="_blank" rel="noopener">SocialReels</a></li>
+        <li><a href="https://lexwaypoint.com.au/">LEX Waypoint</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Studio</h4><ul>
+        <li><a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a></li>
+        <li><a href="tel:+61363588887">03 6358 8887</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms-of-service.html">Terms</a></li>
+        <li><a href="data-residency.html">Data residency</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-legal">
+      <span>© <span id="year">2026</span> Avocado Pty Ltd · ACN 652 199 687 · ABN 81 652 199 687</span>
+      <span>Made in Australia</span>
+    </div>
+  </footer>
 
-            <div class="grid-3">
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-                    </div>
-                    <h3>Hardware</h3>
-                    <p>Laptops, desktops, networking gear, peripherals. Configured and ready to use.</p>
-                </div>
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
-                    </div>
-                    <h3>Software</h3>
-                    <p>Productivity tools, security solutions, industry-specific applications. Licensed, installed, and set up for your team.</p>
-                </div>
-                <div class="product-card">
-                    <div class="product-card-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
-                    </div>
-                    <h3>Cloud Services</h3>
-                    <p>Email, storage, backups, collaboration tools. Connected and configured properly from the start.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Curated -->
-    <section class="section-white">
-        <div class="container content-block">
-            <span class="section-label">Why Curated</span>
-            <h2 class="section-title">Not every product is right for every business.</h2>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 1.5rem;">The tech world is full of options—some brilliant, some overpriced, some designed for enterprises with IT departments, some barely supported in Australia. We've done the filtering for you.</p>
-            <p style="font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 1rem;">Our recommendations are based on:</p>
-
-            <ul class="check-list">
-                <li><strong>Reliability</strong> — Products that don't fail when you need them most.</li>
-                <li><strong>Value</strong> — The right investment for your size and stage, not the flashiest option.</li>
-                <li><strong>Local support</strong> — Brands and vendors that actually help when something goes wrong in Australia.</li>
-                <li><strong>Compatibility</strong> — Tools that work together, not against each other.</li>
-                <li><strong>Longevity</strong> — Technology that won't need replacing in 18 months.</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Process -->
-    <section class="section-secondary">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 4rem;">
-                <span class="section-label">The Process</span>
-                <h2 class="section-title">How It Works</h2>
-            </div>
-
-            <div class="grid-4">
-                <div class="card-step">
-                    <div class="step-number">1</div>
-                    <h3>We understand your needs</h3>
-                    <p>What does your team actually do day-to-day? What's frustrating them? What's holding your business back? We start with the business problem, not the product catalogue.</p>
-                </div>
-                <div class="card-step">
-                    <div class="step-number">2</div>
-                    <h3>We recommend the right fit</h3>
-                    <p>Based on your needs and budget, we suggest specific products—and explain why they're right for you in plain terms.</p>
-                </div>
-                <div class="card-step">
-                    <div class="step-number">3</div>
-                    <h3>We supply and set up</h3>
-                    <p>We procure the hardware and software, configure everything to work together, and deliver it ready to use. No boxes of equipment sitting in your office waiting for "someone" to set them up.</p>
-                </div>
-                <div class="card-step">
-                    <div class="step-number">4</div>
-                    <h3>We support the transition</h3>
-                    <p>We make sure your team knows how to use the new tools, and we're here if questions come up in the first few weeks.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Examples -->
-    <section class="section-white">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 4rem;">
-                <span class="section-label">Real Examples</span>
-                <h2 class="section-title">See what's possible</h2>
-            </div>
-
-            <div class="grid-3">
-                <div class="card">
-                    <h3>New team member? Sorted.</h3>
-                    <p>A configured laptop, email account, software access, and security settings—ready for their first day, not their second week.</p>
-                </div>
-                <div class="card">
-                    <h3>Office upgrade without the headache.</h3>
-                    <p>New machines, migrated files, connected printers, working Wi-Fi. We handle the transition so your team doesn't lose a day.</p>
-                </div>
-                <div class="card">
-                    <h3>Finally, a backup system you can trust.</h3>
-                    <p>Automatic cloud backups configured properly, tested, and monitored. Because "I thought it was backing up" isn't a business continuity plan.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Benefits -->
-    <section class="section-secondary">
-        <div class="container">
-            <div class="content-block" style="text-align: center; margin-bottom: 3rem;">
-                <span class="section-label">The Benefits</span>
-                <h2 class="section-title">Why work with us</h2>
-            </div>
-
-            <div class="grid-4">
-                <div class="benefit-card">
-                    <h4>Skip the research spiral</h4>
-                    <p>We've already tested what works for businesses like yours.</p>
-                </div>
-                <div class="benefit-card">
-                    <h4>Ready to use, not unbox</h4>
-                    <p>Everything configured and working before it reaches your desk.</p>
-                </div>
-                <div class="benefit-card">
-                    <h4>Australian-first</h4>
-                    <p>Local support, local compliance, local pricing realities.</p>
-                </div>
-                <div class="benefit-card">
-                    <h4>No upselling</h4>
-                    <p>We recommend what's right for you, not what earns us the biggest margin.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section-navy" id="contact">
-        <div class="hero-bg">
-            <div class="hero-orb hero-orb-1" style="opacity: 0.2;"></div>
-        </div>
-        <div class="container content-block" style="text-align: center; position: relative; z-index: 10;">
-            <h2 class="section-title" style="color: white;">Tired of buying tech that doesn't quite work?</h2>
-            <p style="font-size: 1.25rem; color: var(--text-tertiary); margin-bottom: 2.5rem;">Let us handle it. Tell us what's frustrating you or holding you back, and we'll recommend the right tools for your business. No pressure, no jargon—just practical advice from people who've seen what works.</p>
-            <a href="#" class="btn btn-primary" data-audit-trigger>Book a free tech audit <span class="arrow">→</span></a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <a href="index.html" class="logo" style="margin-bottom: 1rem; display: inline-flex;">
-                        <img src="avocado-logo-wordmark.svg" alt="Avocado" height="40">
-                    </a>
-                    <p style="color: var(--text-tertiary); font-size: 0.9rem; max-width: 300px; line-height: 1.7;">Helping Australian small businesses grow smarter with technology solutions that actually work.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="strategy-consulting.html">Strategy Consulting</a></li>
-                        <li><a href="workflow-solutions.html">Workflow Solutions</a></li>
-                        <li><a href="curated-tech.html">Curated Tech Products</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="callconcierge.html">CallConcierge</a></li>
-                        <li><a href="index.html#products">Business Templates</a></li>
-                        <li><a href="index.html#products">Growth Guides</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="index.html#why-us">About Us</a></li>
-                        <li><a href="index.html#testimonials">Client Stories</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
-                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
-                <p style="font-size: 0.875rem; color: var(--text-tertiary);">&copy; 2026 Avocado Pty Ltd. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="audit-modal.js" defer></script>
+  <script src="sleeve.js" defer></script>
 </body>
 </html>
