@@ -73,3 +73,17 @@
   .legal-body { background: #fff; display: block; }
   .legal-body::before { display: none; }
 }
+
+/* ---------- case studies (shared reading shell) ---------- */
+.case-snapshot dl { margin: 0; display: grid; gap: 16px; }
+.case-snapshot dt { font-size: 13px; font-weight: 600; color: #3f3d37; margin-bottom: 2px; }
+.case-snapshot dd { margin: 0; font-size: 16px; line-height: 1.45; color: var(--ink); }
+.case-doc h3 { margin-top: 28px; }
+.case-cta { margin-top: 64px; background: var(--ink); color: var(--gold); border-radius: var(--r-lg); padding: clamp(28px, 4vw, 48px); }
+.case-cta h2 { color: var(--gold); margin: 0 0 12px; font-size: clamp(34px, 3.4vw, 48px); }
+.case-cta p { color: var(--on-ink-soft); margin: 0 0 24px; max-width: 52ch; }
+.case-cta-actions { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.case-cta-actions a:not(.btn) { color: var(--gold); text-decoration-color: rgba(202,167,92,.5); }
+.legal-doc .case-cta a.btn { color: var(--ink); text-decoration: none; }
+@media (max-width: 1100px) { .case-snapshot dl { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } }
+@media (max-width: 760px) { .case-snapshot dl { grid-template-columns: 1fr; } }

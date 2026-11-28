@@ -216,6 +216,8 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .sleeve .crop-full-r img { object-position: top; filter: grayscale(1) contrast(1.55) brightness(1.12); }
 .session { position: absolute; left: 6%; top: 6%; font-size: 14px; font-weight: 600; color: var(--gold); }
 .sleeve.is-placeholder .session { color: var(--ink); }
+.sleeve.is-case .sleeve-meta.left { max-width: 34ch; }
+.case-read { position: absolute; right: 6%; bottom: 8%; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
 
 /* ---------- 4. liner notes ---------- */
 .notes { background: var(--ink); color: var(--gold); padding: var(--section) var(--edge); overflow: hidden; }
@@ -307,6 +309,8 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .sleeves { grid-template-columns: 1fr; }
   .sleeve:nth-child(n) { grid-column: 1; aspect-ratio: 1 / 1; }
   .sleeve.is-waypoint { order: -1; }
+  .sleeve.is-case .sleeve-title { bottom: 17%; }
+  .case-read { right: auto; left: 6%; bottom: 7%; }
   .sleeve-title { font-size: clamp(32px, 9.5vw, 48px); }
   .sleeve-meta { max-width: 44%; font-size: 14px; }
   .sleeve-meta b { font-size: 15px; }
