@@ -23,29 +23,243 @@
     const analytics = getAnalytics(app);
   </script>
 
-  <title>Avocado Digital | Smart Solutions for Australian Small Business</title>
-  <meta name="description" content="Avocado Digital is a small Australian software studio building durable tools for SMBs — bespoke software, curated technology, strategy, intake analytics and improvement for law firms, and our products LEX Phone, Call Concierge and SocialReels." />
+  <title>Avocado Digital | Bespoke software for Australian business</title>
+  <meta name="description" content="Avocado Digital is a small Melbourne studio that designs, builds and runs bespoke software for Australian businesses, and runs its own products in market: LEX Phone, Call Concierge and SocialReels, plus LEX Waypoint for law firms." />
+  <meta name="theme-color" content="#caa75c" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
 
-  <!-- Fonts: serif (display) + grotesk + mono. -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="tokens.css" />
-  <link rel="stylesheet" href="sections.css" />
-  <link rel="stylesheet" href="polish.css" />
-
-  <!-- React + Babel (pinned) -->
-  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="sleeve.css" />
+  <script>document.documentElement.classList.add('js');</script>
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="e9VsBucyXJGXh0kRGW+IGA" async></script>
 </head>
 <body>
-  <div id="root"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <script type="text/babel" src="tweaks-panel.jsx"></script>
-  <script type="text/babel" src="app.jsx"></script>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wordmark" viewBox="4 0 329.38 48"><polygon points="4.00,44.00 48.00,44.00 32.29,4.00 19.71,4.00"/><polygon points="46.79,4.00 90.79,4.00 73.86,44.00 63.71,44.00"/><circle cx="115.98" cy="24" r="21"/><path d="M182.18 4H168.98A22.00 20 0 0 0 168.98 44H182.18Z"/><polygon points="192.18,44.00 236.18,44.00 220.47,4.00 207.90,4.00"/><path d="M246.18 4H259.38A22.00 20 0 0 1 259.38 44H246.18Z"/><circle cx="312.38" cy="24" r="21"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+  </svg>
+
+  <main id="main">
+    <!-- 1. Hero sleeve -->
+    <section class="hero" aria-labelledby="hero-title">
+      <header class="site-head">
+        <a class="wordmark" href="/" aria-label="Avocado Digital home"><svg viewBox="0 0 329.38 48" role="img" aria-hidden="true"><use href="#wordmark"/></svg></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#build" class="hide-md">What we build</a>
+          <a href="#sessions" class="hide-md">Work</a>
+          <a href="#notes" class="hide-md">How we work</a>
+          <a href="#start" class="nav-cta">Start a project</a>
+        </nav>
+      </header>
+
+      <figure class="hero-photo duo is-photo">
+        <img src="img/studio/founder-phone.webp" alt="Sunil Chand, director of Avocado Digital, laughing on a vintage telephone at a law conference stand" width="982" height="1470" />
+      </figure>
+
+      <div class="hero-copy">
+        <h1 id="hero-title" class="hero-title display">Bespoke<br />software.</h1>
+        <p class="hero-lede">Designed, built and run by the people you meet. A small Melbourne studio making custom software for Australian businesses since 2021.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#start">Start a project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="textlink" href="#sessions">See the work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. What we build -->
+    <section id="build" class="build on-ink" aria-labelledby="build-title">
+      <div class="build-head">
+        <h2 id="build-title" class="display">What we build</h2>
+        <p>Small enough to be considered, long enough to matter. We start with a written memo, then we begin.</p>
+      </div>
+      <ul class="lines">
+        <li class="line is-active">
+          <button class="line-btn" type="button" aria-expanded="true" aria-controls="line-1">
+            <span class="line-name display">Workflow software</span>
+            <span class="line-sum">Internal tools that fit the way your business actually runs.</span>
+          </button>
+          <div class="line-detail" id="line-1">
+            <div class="line-detail-inner">
+              <p>Bookings, dispatch, inventory, finance. We design and build software around how your team already works, replacing spreadsheets, not multiplying them.</p>
+              <ul><li>Discovery and mapping</li><li>Custom web, iOS and Android apps</li><li>Integration and migration</li><li>Ongoing care</li></ul>
+              <a class="textlink" href="workflow-solutions.html">Workflow Solutions</a>
+            </div>
+          </div>
+        </li>
+        <li class="line">
+          <button class="line-btn" type="button" aria-expanded="false" aria-controls="line-2">
+            <span class="line-name display">The right tools</span>
+            <span class="line-sum">A considered stack for owners who don't want a CIO.</span>
+          </button>
+          <div class="line-detail" id="line-2" inert>
+            <div class="line-detail-inner">
+              <p>We choose, configure and maintain a set of tools that matches your size and ambition, and stays out of your way.</p>
+              <ul><li>Stack audit</li><li>Vendor selection</li><li>Implementation</li><li>Quarterly reviews</li></ul>
+              <a class="textlink" href="curated-tech.html">Curated Technology</a>
+            </div>
+          </div>
+        </li>
+        <li class="line">
+          <button class="line-btn" type="button" aria-expanded="false" aria-controls="line-3">
+            <span class="line-name display">Strategy</span>
+            <span class="line-sum">Decide what to build, what to buy and what to leave alone.</span>
+          </button>
+          <div class="line-detail" id="line-3" inert>
+            <div class="line-detail-inner">
+              <p>Half-day to half-year engagements. Plain English, written deliverables, no theatre.</p>
+              <ul><li>Strategy intensives</li><li>Roadmap shaping</li><li>Pre-mortems</li><li>Fractional CTO</li></ul>
+              <a class="textlink" href="strategy-consulting.html">Strategy Consulting</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 3. Sessions: work and products -->
+    <section id="sessions" class="sessions" aria-labelledby="sessions-title">
+      <div class="sessions-head">
+        <h2 id="sessions-title" class="display">The work</h2>
+        <p>We run our own products in market, so the software we build for you comes from people who ship and operate it every day.</p>
+      </div>
+      <div class="sleeves">
+        <a class="sleeve is-black" href="https://lexphone.com.au/" target="_blank" rel="noopener">
+          <figure class="duo crop-full-r" aria-hidden="true"><img src="lex-phone-app-home.png" alt="" loading="lazy" /></figure>
+          <span class="session">AVO 01 · Product <span class="seg-3">· Legal</span></span>
+          <h3 class="sleeve-title display">LEX<br />Phone</h3>
+          <span class="sleeve-meta left"><b>In market</b>The phone system for Australian law firms. AI call notes filed to the matter in Smokeball and Clio.</span>
+        </a>
+        <a class="sleeve is-field" href="callconcierge.html">
+          <svg class="cc-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M70 22A36 36 0 1 0 70 78" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="butt"/><circle cx="74" cy="50" r="7" fill="currentColor"/></svg>
+          <span class="session">AVO 02 · Product <span class="seg-3">· Legal</span></span>
+          <h3 class="sleeve-title display">Call<br />Concierge</h3>
+          <span class="sleeve-meta left"><b>In market</b>Live Australian new-client intake for law firms, connected to LEX Phone.</span>
+        </a>
+        <a class="sleeve is-field is-case" href="case-study-barrister-private-ai.html">
+          <span class="session">AVO 03 · Client work <span class="seg-3">· Legal</span></span>
+          <span class="sleeve-meta left"><b>Case study</b>A private brief-analysis assistant for a barrister, in an account they own and hosted in Sydney. Working in about a week and a half.</span>
+          <h3 class="sleeve-title display">Private AI for<br />a barrister</h3>
+          <span class="case-read">Read the case study →</span>
+        </a>
+        <a class="sleeve is-waypoint" href="https://lexwaypoint.com.au/">
+          <figure class="duo is-photo crop-tr2" aria-hidden="true"><img src="img/studio/waypoint-booth.webp" alt="" loading="lazy" /></figure>
+          <figure class="duo is-photo crop-br2" aria-hidden="true"><img src="img/studio/founder-waypoint-screen.webp" alt="" loading="lazy" /></figure>
+          <h3 class="sleeve-title display top">LEX<br />Waypoint</h3>
+          <span class="sleeve-meta bl"><span class="session-inline">AVO 04 · Service <span class="seg-3">· Legal</span></span><b>Now onboarding</b>Leads-to-matter analytics for Australian law firms. Every call and enquiry is followed to the matter it became, and that's what keeps your marketing fine&#8209;tuned and finessed.</span>
+        </a>
+        <a class="sleeve" href="https://socialreels.ai" target="_blank" rel="noopener">
+          <figure class="duo is-photo crop-r" aria-hidden="true"><video src="socialreels-reel.mp4" muted loop playsinline autoplay preload="metadata"></video></figure>
+          <h3 class="sleeve-title display top">Social<br />Reels</h3>
+          <span class="sleeve-meta bl"><span class="session-inline">AVO 05 · Product <span class="seg-3">· Small business</span></span><b>Private beta</b>Short-form video for small business. Briefs in, reels out.</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Liner notes -->
+    <section id="notes" class="notes on-ink" aria-labelledby="notes-title">
+      <div class="notes-grid">
+        <div>
+          <h2 id="notes-title" class="display">Liner notes</h2>
+          <p class="notes-intro">Four commitments that shape every engagement.</p>
+          <figure class="notes-photo duo is-photo">
+            <img src="img/studio/business-cards-phone.webp" alt="Avocado Digital business cards in front of a vintage telephone" width="2000" height="1333" loading="lazy" />
+          </figure>
+        </div>
+        <div class="notes-cols">
+          <div class="note"><h3>Memos before mockups.</h3><p>Every engagement starts with a written memo: what we heard, what we'd do, what we wouldn't. If the memo is wrong, the work was going to be wrong.</p></div>
+          <div class="note"><h3>Small enough to care.</h3><p>We're small on purpose. Fewer engagements, with the people doing the work. No hand-off to a junior team after the pitch.</p></div>
+          <div class="note"><h3>Buy, build or leave alone.</h3><p>Most software problems shouldn't become projects. We're happy to talk you out of a build if a better off-the-shelf path exists.</p></div>
+          <div class="note"><h3>Durable, not novel.</h3><p>We choose proven technology on purpose. The work has to outlast the engagement.</p></div>
+        </div>
+      </div>
+      <p class="credits"><span><b>Played for</b></span><span>Lawyers</span><span>IT consultants</span><span>Small business owners</span><span>Allied health</span><span>Independent retail</span><span>Veterinary</span><span>Hospitality</span></p>
+    </section>
+
+    <!-- 5. Start a project -->
+    <section id="start" class="start" aria-labelledby="start-title">
+      <div class="start-aside">
+        <h2 id="start-title" class="display">Start a<br />project.</h2>
+        <p>Tell us what's slowing your business down. We'll come back with a few questions, or a short memo on whether software is the right answer.</p>
+        <div class="contact-lines">
+          <a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a>
+          <a href="tel:+61363588887">03 6358 8887</a>
+        </div>
+        <figure class="start-photo duo is-photo">
+          <img src="img/studio/business-card-hand.webp" alt="An Avocado Digital business card being handed over" width="2000" height="1332" loading="lazy" />
+        </figure>
+      </div>
+
+      <form class="form on-ink" id="project-form" novalidate>
+        <div class="form-body">
+          <h3>Tell us about it</h3>
+          <p>Four questions. A person from the studio reads every one.</p>
+          <div class="field-row">
+            <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required /></div>
+            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required /></div>
+          </div>
+          <div class="field"><label for="f-size">Team size</label>
+            <select id="f-size" name="business_size" required>
+              <option value="" disabled selected>Choose one</option>
+              <option value="solo">Just me</option>
+              <option value="2-5">2 to 5 people</option>
+              <option value="6-20">6 to 20 people</option>
+              <option value="20+">More than 20</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-need">What do you need built?</label>
+            <textarea id="f-need" name="manual_tasks" required placeholder="e.g. Our quotes live in three spreadsheets and the team re-types every job into Xero."></textarea>
+          </div>
+          <div class="form-foot">
+            <button class="btn" type="submit">Send it <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <span class="form-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="form-done" tabindex="-1">
+          <h3>Thanks. It's with us.</h3>
+          <p>We'll be in touch soon. If it's urgent, call 03 6358 8887.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-foot on-ink">
+    <div class="foot-top">
+      <div>
+        <svg viewBox="0 0 329.38 48" role="img" aria-label="Avocado Digital"><use href="#wordmark"/></svg>
+        <p>Bespoke software, designed, built and run in Melbourne since 2021.</p>
+      </div>
+      <div class="foot-col"><h4>Services</h4><ul>
+        <li><a href="workflow-solutions.html">Workflow Solutions</a></li>
+        <li><a href="curated-tech.html">Curated Technology</a></li>
+        <li><a href="strategy-consulting.html">Strategy Consulting</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Products</h4><ul>
+        <li><a href="https://lexphone.com.au/" target="_blank" rel="noopener">LEX Phone</a></li>
+        <li><a href="callconcierge.html">Call Concierge</a></li>
+        <li><a href="https://socialreels.ai" target="_blank" rel="noopener">SocialReels</a></li>
+        <li><a href="https://lexwaypoint.com.au/">LEX Waypoint</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Studio</h4><ul>
+        <li><a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a></li>
+        <li><a href="tel:+61363588887">03 6358 8887</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms-of-service.html">Terms</a></li>
+        <li><a href="data-residency.html">Data residency</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-legal">
+      <span>© <span id="year">2026</span> Avocado Pty Ltd · ACN 652 199 687 · ABN 81 652 199 687</span>
+      <span>Made in Australia</span>
+    </div>
+  </footer>
+
+  <script src="sleeve.js" defer></script>
 </body>
 </html>

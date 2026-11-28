@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Firebase Analytics -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.3.0/firebase-app.js";
+      import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.3.0/firebase-analytics.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyDtvPl1WNd3-mzdAo_HvOyKcN2KdJThY2E",
+        authDomain: "ezybiz-e06b6.firebaseapp.com",
+        projectId: "ezybiz-e06b6",
+        storageBucket: "ezybiz-e06b6.firebasestorage.app",
+        messagingSenderId: "344431214322",
+        appId: "1:344431214322:web:e517e19d3cc2245412da6b",
+        measurementId: "G-6YES9LPFKD"
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const analytics = getAnalytics(app);
+    </script>
+    <title>Case study: a private AI assistant for a barrister | Avocado Digital</title>
+    <meta name="description" content="How Avocado Digital set up a private brief-analysis assistant for a Victorian barrister, in an account the barrister owns, without putting client material at risk.">
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sleeve.css">
+    <link rel="stylesheet" href="legal.css">
+    <meta name="theme-color" content="#caa75c">
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="e9VsBucyXJGXh0kRGW+IGA" async></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wordmark" viewBox="4 0 329.38 48"><polygon points="4.00,44.00 48.00,44.00 32.29,4.00 19.71,4.00"/><polygon points="46.79,4.00 90.79,4.00 73.86,44.00 63.71,44.00"/><circle cx="115.98" cy="24" r="21"/><path d="M182.18 4H168.98A22.00 20 0 0 0 168.98 44H182.18Z"/><polygon points="192.18,44.00 236.18,44.00 220.47,4.00 207.90,4.00"/><path d="M246.18 4H259.38A22.00 20 0 0 1 259.38 44H246.18Z"/><circle cx="312.38" cy="24" r="21"/></symbol>
+  </svg>
+
+  <div class="legal-top">
+    <header class="site-head">
+      <a class="wordmark" href="index.html" aria-label="Avocado Digital home"><svg viewBox="0 0 329.38 48" role="img" aria-hidden="true"><use href="#wordmark"/></svg></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#build" class="hide-md">What we build</a>
+        <a href="index.html#sessions" class="hide-md">Work</a>
+        <a href="index.html#notes" class="hide-md">How we work</a>
+        <a href="index.html#start" class="nav-cta">Start a project</a>
+      </nav>
+    </header>
+    <div class="legal-title">
+      <h1 class="display">A private AI assistant for a barrister's briefs</h1>
+      <p>How we helped a barrister bring AI into their day-to-day work, without putting client material at risk.</p>
+    </div>
+  </div>
+
+  <main id="main" class="legal-body case-body">
+    <aside class="legal-toc case-snapshot" aria-labelledby="snapshot-title">
+      <h2 id="snapshot-title">Client snapshot</h2>
+      <dl>
+        <div><dt>Client</dt><dd>A barrister at the Victorian Bar</dd></div>
+        <div><dt>What we did</dt><dd>A Practice Workflow Review, plus a private brief-analysis assistant</dd></div>
+        <div><dt>How long it took</dt><dd>About a week and a half from first conversation to a working setup</dd></div>
+      </dl>
+    </aside>
+    <article class="legal-doc case-doc">
+      <p class="last-updated">AVO 03 · Client work · Legal</p>
+
+      <h2 id="the-challenge">The challenge</h2>
+      <p>A barrister's work runs on confidential briefs. This client wanted to use AI to help read, search and analyse them, but the usual public AI tools weren't an option for client material. Court guidance in Victoria says confidential or sensitive information shouldn't be entered into public AI tools, and a barrister's duty of confidentiality doesn't stop at the chambers door.</p>
+      <p>What they needed was AI they could trust with the material, set up around the way they already work.</p>
+
+      <h2 id="what-we-did">What we did</h2>
+      <h3>We started by listening.</h3>
+      <p>We began by talking through their goals. From there we proposed a Practice Workflow Review: a fixed-scope engagement with one in-person session, a written plan afterwards, and a follow-up call to see how things were going.</p>
+      <h3>We kept the confidentiality terms in writing.</h3>
+      <p>Before we started, the engagement letter promised that we would:</p>
+      <ul>
+        <li>treat all of the barrister's business and client information as confidential</li>
+        <li>work on the barrister's own devices wherever possible</li>
+        <li>not put any client material into any AI tool without the barrister's express approval</li>
+        <li>recommend Australian-hosted tools, or tools that don't train on the barrister's data</li>
+        <li>keep no copies of client material</li>
+      </ul>
+      <h3>We built a private brief-analysis assistant.</h3>
+      <p>On the day of the session we set up a private assistant for reading, searching and analysing briefs, which only the barrister can use:</p>
+      <ul>
+        <li>It runs in the barrister's own Amazon Web Services account in Sydney, and the barrister is the account owner.</li>
+        <li>Briefs, the search index and chat history are stored on the barrister's own server in Sydney, on an encrypted disk.</li>
+        <li>Only the question and the relevant passages are sent to Claude, the AI made by Anthropic, which processes them in the United States. It runs on the barrister's own Claude account, and Anthropic does not use that data to train AI.</li>
+        <li>Each matter gets its own workspace, so material from one brief doesn't surface in another.</li>
+        <li>Answers come back with references to the source documents, so each one can be checked against the original.</li>
+      </ul>
+      <h3>We wrote it all down in plain English.</h3>
+      <p>The barrister received:</p>
+      <ul>
+        <li>a <strong>setup record</strong>, showing how the system is built, where information goes, who can access it and what support is available</li>
+        <li>a <strong>user manual</strong> with step-by-step setup and worked examples for everyday barrister tasks: evidence matrices, comparing inconsistencies between documents, picking up gaps in a brief, finding transcript references and preparing costs disclosures</li>
+        <li>a <strong>guidance check</strong> that sets out how the setup supports the Supreme Court of Victoria's Practice Note SC Gen 25 and the legal regulators' joint statement on AI. It is clear about which parts we've set up, which are shared and which stay with the barrister's professional judgement. It is not a certification of compliance.</li>
+      </ul>
+
+      <h2 id="what-changed">What changed</h2>
+      <p>Within days of our first conversation, the barrister had:</p>
+      <ul>
+        <li><strong>A private assistant for their briefs</strong> that they control, in their own account, with documents stored in Sydney.</li>
+        <li><strong>A clear picture of where their information goes</strong>, written in plain terms they can show a clerk, chambers or anyone else who asks.</li>
+        <li><strong>A manual built around their own work</strong>, so they can start with real tasks on day one.</li>
+        <li><strong>A warranty and a way to get help.</strong> We fix anything that doesn't work as described for 30 days from installation, and we can make changes or shut the service down at any time.</li>
+      </ul>
+      <p>We're still early in the story. We have asked the barrister to log in and check that everything works as expected, and we'll add their experience here once they've had time to use it.</p>
+
+      <h2 id="why-it-matters">Why it matters to us</h2>
+      <p>At Avocado, our mission is to use technology to connect law firms with their clients on a human level. For this client, that meant starting from how they work and building something they can understand, check and control, rather than asking them to fit around a tool.</p>
+
+      <div class="case-cta on-ink">
+        <h2 id="talk-to-us" class="display">Talk to us</h2>
+        <p>Thinking about how AI could fit into your practice without putting your clients' confidences at risk? We'd love to hear how you work.</p>
+        <div class="case-cta-actions">
+          <a class="btn" href="index.html#start">Start a project <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg></a>
+          <a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a>
+          <a href="tel:+61363588887">03 6358 8887</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-foot on-ink">
+    <div class="foot-top">
+      <div>
+        <svg viewBox="0 0 329.38 48" role="img" aria-label="Avocado Digital"><use href="#wordmark"/></svg>
+        <p>Bespoke software, designed, built and run in Melbourne since 2021.</p>
+      </div>
+      <div class="foot-col"><h4>Services</h4><ul>
+        <li><a href="workflow-solutions.html">Workflow Solutions</a></li>
+        <li><a href="curated-tech.html">Curated Technology</a></li>
+        <li><a href="strategy-consulting.html">Strategy Consulting</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Products</h4><ul>
+        <li><a href="https://lexphone.com.au/" target="_blank" rel="noopener">LEX Phone</a></li>
+        <li><a href="callconcierge.html">Call Concierge</a></li>
+        <li><a href="https://socialreels.ai" target="_blank" rel="noopener">SocialReels</a></li>
+        <li><a href="https://lexwaypoint.com.au/">LEX Waypoint</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Studio</h4><ul>
+        <li><a href="mailto:hello@avocadodigital.com.au">hello@avocadodigital.com.au</a></li>
+        <li><a href="tel:+61363588887">03 6358 8887</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms-of-service.html">Terms</a></li>
+        <li><a href="data-residency.html">Data residency</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-legal">
+      <span>© <span id="year">2026</span> Avocado Pty Ltd · ACN 652 199 687 · ABN 81 652 199 687</span>
+      <span>Made in Australia</span>
+    </div>
+  </footer>
+
+  <script src="sleeve.js" defer></script>
+</body>
+</html>

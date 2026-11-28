@@ -1,0 +1,107 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "wide-tracking",
+        "value": "*",
+        "files": [
+          "waypoint/women-in-law-2026/index.html"
+        ],
+        "createdAt": "2026-11-02T03:37:28.660Z",
+        "reason": "agent decision, not user confirmed: .06em/.05em tracking is only on the short small-caps eyebrow and wordmark, matching the existing Waypoint pages; body text has none"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-28T06:31:25.739Z",
+        "reason": "agent decision, not user confirmed: throwaway decision sketch; drawers set inside the cabinet frame are the direction's concept, not stacked cards"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-gameboy.html"
+        ],
+        "createdAt": "2026-11-28T06:31:25.756Z",
+        "reason": "agent decision, not user confirmed: throwaway decision sketch for a challenger card, not shipping UI"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/r2-assigned.html"
+        ],
+        "createdAt": "2026-11-28T07:34:22.271Z",
+        "reason": "agent decision, not user confirmed: 10px line is decorative banknote microprint, not body text"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/r2-accretion.html"
+        ],
+        "createdAt": "2026-11-28T07:34:22.289Z",
+        "reason": "agent decision, not user confirmed: the glow is the photon ring the Event Horizon direction depicts, not an accent shadow"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/r2-model-pick.html"
+        ],
+        "createdAt": "2026-11-28T07:35:12.242Z",
+        "reason": "agent decision, not user confirmed: giant headline is the Annual Report direction's premise; user asked for bolder; decision sketch only"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/r2-hoffmann.html"
+        ],
+        "createdAt": "2026-11-28T07:35:12.266Z",
+        "reason": "agent decision, not user confirmed: user asked for bolder; headline fits its cartouche; decision sketch only"
+      },
+      {
+        "rule": "wide-tracking",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/r2-assigned.html"
+        ],
+        "createdAt": "2026-11-28T07:35:12.285Z",
+        "reason": "agent decision, not user confirmed: tracking is on the decorative banknote microprint strip only"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/r2-model-pick.html"
+        ],
+        "createdAt": "2026-11-28T07:35:12.304Z",
+        "reason": "agent decision, not user confirmed: false positive; case panel children are absolutely positioned with 36px insets"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T07:56:28.374Z",
+        "reason": "agent decision, not user confirmed: false positive; build/notes sections carry clamp() padding of 88-168px and the title-line buttons have 18-28px padding, verified in computed styles and captures"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "sleeve.css"
+        ],
+        "createdAt": "2026-11-28T08:53:47.313Z",
+        "reason": "user confirmed: user accepted the Broadsheet variant (six-column newsprint rules) in an Impeccable live session on 2026-11-28"
+      }
+    ]
+  }
+}

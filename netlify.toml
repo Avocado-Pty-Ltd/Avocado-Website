@@ -237,42 +237,42 @@
   force = true
 
 # Legal SEO was repositioned as Law Firm Intake, which was then renamed
-# LEX Waypoint (part of EzyBiz LEX) and moved to its own subdomain. Every old
+# LEX Waypoint (part of EzyBiz LEX) and moved to lexwaypoint.com.au. Every old
 # page 301s straight there, so existing links and search listings carry over
 # in one hop.
 
 [[redirects]]
   from = "/lex-waypoint.html"
-  to = "https://lexwaypoint.avocadodigital.com.au/"
+  to = "https://lexwaypoint.com.au/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/lex-waypoint"
-  to = "https://lexwaypoint.avocadodigital.com.au/"
+  to = "https://lexwaypoint.com.au/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/law-firm-intake.html"
-  to = "https://lexwaypoint.avocadodigital.com.au/"
+  to = "https://lexwaypoint.com.au/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/law-firm-intake"
-  to = "https://lexwaypoint.avocadodigital.com.au/"
+  to = "https://lexwaypoint.com.au/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/legal-seo.html"
-  to = "https://lexwaypoint.avocadodigital.com.au/"
+  to = "https://lexwaypoint.com.au/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/legal-seo"
-  to = "https://lexwaypoint.avocadodigital.com.au/"
+  to = "https://lexwaypoint.com.au/"
   status = 301
   force = true

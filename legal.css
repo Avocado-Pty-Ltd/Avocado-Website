@@ -1,0 +1,89 @@
+/* =========================================================================
+   AVOCADO DIGITAL: LEGAL PAGES (privacy, terms, data residency)
+   Reading surface in the Session Sleeve world. Loaded after sleeve.css,
+   which supplies the tokens, buttons, wordmark nav and footer.
+   ========================================================================= */
+
+/* ---------- header band ---------- */
+.legal-top { background: var(--gold); }
+.legal-top .site-head { position: static; padding: 26px var(--edge); }
+.legal-title {
+  padding: clamp(40px, 6vw, 88px) var(--edge) clamp(44px, 6vw, 80px);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: end;
+}
+.legal-title h1 { font-size: clamp(52px, 7vw, 104px); margin: 0; }
+.legal-title p { margin: 0; max-width: 40ch; font-size: clamp(18px, 1.4vw, 21px); color: var(--ink-soft); }
+
+/* ---------- reading room ---------- */
+.legal-body {
+  background: var(--newsprint); position: relative; isolation: isolate;
+  padding: clamp(56px, 7vw, 104px) var(--edge) var(--section);
+  display: grid; grid-template-columns: minmax(180px, 260px) minmax(0, 72ch); gap: clamp(40px, 6vw, 112px);
+  justify-content: start;
+}
+.legal-body::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .16; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.09 0 0 0 0 0.07 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* on this page */
+.legal-toc { position: sticky; top: 28px; align-self: start; max-height: calc(100vh - 56px); overflow: auto; }
+.legal-toc h2 { font: 600 14px/1.3 var(--body); margin: 0 0 14px; padding-bottom: 12px; border-bottom: 4px double var(--ink); }
+.legal-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.legal-toc a { display: block; padding: 6px 0; font-size: 15px; line-height: 1.35; color: #3f3d37; text-decoration: none; }
+.legal-toc a:hover { color: var(--ink); text-decoration: underline; }
+
+/* the document */
+.legal-doc { font-size: 17px; line-height: 1.7; color: #22211d; }
+.legal-doc .last-updated {
+  display: inline-block; margin: 0 0 40px; padding: 7px 14px; border-radius: 999px;
+  background: var(--ink); color: var(--gold); font-size: 14px; font-weight: 600;
+}
+.legal-doc h2 {
+  font-family: var(--display); font-weight: 400; letter-spacing: -.015em; line-height: 1.08;
+  font-size: clamp(28px, 2.6vw, 38px); margin: 64px 0 18px; scroll-margin-top: 24px;
+}
+.legal-doc h2:first-of-type { margin-top: 0; }
+.legal-doc h3 { font: 700 19px/1.3 var(--body); margin: 32px 0 10px; }
+.legal-doc p { margin: 0 0 16px; }
+.legal-doc ul, .legal-doc ol { margin: 0 0 20px; padding-left: 1.3em; }
+.legal-doc li { margin: 0 0 8px; padding-left: .2em; }
+.legal-doc li::marker { color: var(--gold-deep); }
+.legal-doc strong { font-weight: 700; color: var(--ink); }
+.legal-doc a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold-deep); text-decoration-thickness: 2px; }
+.legal-doc a:hover { text-decoration-color: var(--ink); }
+.legal-doc table { width: 100%; border-collapse: collapse; margin: 0 0 24px; font-size: 16px; }
+.legal-doc th, .legal-doc td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(12,12,12,.16); vertical-align: top; }
+.legal-doc th { font-weight: 700; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1100px) {
+  .legal-title { grid-template-columns: 1fr; }
+  .legal-body { grid-template-columns: minmax(0, 1fr); }
+  .legal-toc { position: static; max-height: none; }
+  .legal-toc ol { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); column-gap: 24px; }
+}
+@media (max-width: 760px) {
+  .legal-top .site-head { padding: 18px var(--edge); }
+  .legal-toc ol { grid-template-columns: 1fr; }
+  .legal-doc { font-size: 17px; }
+}
+@media print {
+  .legal-top .site-nav, .legal-toc, .site-foot .foot-top > div:not(:first-child) { display: none; }
+  .legal-body { background: #fff; display: block; }
+  .legal-body::before { display: none; }
+}
+
+/* ---------- case studies (shared reading shell) ---------- */
+.case-snapshot dl { margin: 0; display: grid; gap: 16px; }
+.case-snapshot dt { font-size: 13px; font-weight: 600; color: #3f3d37; margin-bottom: 2px; }
+.case-snapshot dd { margin: 0; font-size: 16px; line-height: 1.45; color: var(--ink); }
+.case-doc h3 { margin-top: 28px; }
+.case-cta { margin-top: 64px; background: var(--ink); color: var(--gold); border-radius: var(--r-lg); padding: clamp(28px, 4vw, 48px); }
+.case-cta h2 { color: var(--gold); margin: 0 0 12px; font-size: clamp(34px, 3.4vw, 48px); }
+.case-cta p { color: var(--on-ink-soft); margin: 0 0 24px; max-width: 52ch; }
+.case-cta-actions { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.case-cta-actions a:not(.btn) { color: var(--gold); text-decoration-color: rgba(202,167,92,.5); }
+.legal-doc .case-cta a.btn { color: var(--ink); text-decoration: none; }
+@media (max-width: 1100px) { .case-snapshot dl { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } }
+@media (max-width: 760px) { .case-snapshot dl { grid-template-columns: 1fr; } }

@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "title": "Design System: Avocado Digital",
+  "extensions": {
+    "colorMeta": {
+      "gold": {
+        "role": "primary",
+        "displayName": "Session Gold",
+        "canonical": "#caa75c",
+        "tonalRamp": [
+          "#2e240f",
+          "#55421c",
+          "#83672b",
+          "#b18b3a",
+          "#caa75c",
+          "#d9c18c",
+          "#e8daba",
+          "#f7f3e8"
+        ]
+      },
+      "gold-deep": {
+        "role": "primary",
+        "displayName": "Pressed Gold",
+        "canonical": "#b8954b",
+        "tonalRamp": [
+          "#2c2311",
+          "#504120",
+          "#7c6431",
+          "#a88842",
+          "#c2a565",
+          "#d4be91",
+          "#e5d8bd",
+          "#f6f2e9"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Sleeve Black",
+        "canonical": "#0c0c0c",
+        "tonalRamp": [
+          "#0c0c0c",
+          "#1f1f1f",
+          "#383838",
+          "#575757",
+          "#757575",
+          "#949494",
+          "#b2b2b2",
+          "#d1d1d1"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Tobacco",
+        "canonical": "#3a2e14",
+        "tonalRamp": [
+          "#2e2410",
+          "#3a2e14",
+          "#53421d",
+          "#81662c",
+          "#ae8a3c",
+          "#c8a760",
+          "#d8c08d",
+          "#e7d9bb"
+        ]
+      },
+      "on-ink-soft": {
+        "role": "neutral",
+        "displayName": "Parchment Gold",
+        "canonical": "#d9c79c",
+        "tonalRamp": [
+          "#2c2411",
+          "#51421f",
+          "#7d6730",
+          "#aa8b41",
+          "#c4a764",
+          "#d9c79c",
+          "#e6d9bd",
+          "#f7f2e9"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262624",
+          "#3d3d3a",
+          "#5c5c58",
+          "#7f7f7a",
+          "#a3a39e",
+          "#c7c7c3",
+          "#e6e6e3",
+          "#ffffff"
+        ]
+      },
+      "on-paper-soft": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#4a4a46",
+        "tonalRamp": [
+          "#1f1f1d",
+          "#33332f",
+          "#4a4a46",
+          "#66665f",
+          "#85857e",
+          "#a6a69f",
+          "#c9c9c3",
+          "#ecece8"
+        ]
+      },
+      "field-on-ink": {
+        "role": "neutral",
+        "displayName": "Lacquer",
+        "canonical": "#1a1710",
+        "tonalRamp": [
+          "#1a1710",
+          "#262217",
+          "#453d2b",
+          "#6b5f42",
+          "#918059",
+          "#ad9e7a",
+          "#c5baa0",
+          "#dcd5c6"
+        ]
+      },
+      "placeholder-on-ink": {
+        "role": "neutral",
+        "displayName": "Faded Gold",
+        "canonical": "#a08f69",
+        "tonalRamp": [
+          "#252118",
+          "#453d2c",
+          "#6a5e43",
+          "#907f5b",
+          "#a08f69",
+          "#c4b9a1",
+          "#dbd5c7",
+          "#f3f1ec"
+        ]
+      },
+      "error-on-ink": {
+        "role": "error",
+        "displayName": "Error Text on Black",
+        "canonical": "#f0a08c",
+        "tonalRamp": [
+          "#361007",
+          "#631e0d",
+          "#992f14",
+          "#d03f1b",
+          "#e66242",
+          "#f0a08c",
+          "#f4bcae",
+          "#fbe9e4"
+        ]
+      },
+      "error-stroke": {
+        "role": "error",
+        "displayName": "Error Stroke",
+        "canonical": "#e7836b",
+        "tonalRamp": [
+          "#351109",
+          "#611f10",
+          "#953018",
+          "#ca4121",
+          "#e7836b",
+          "#ea917b",
+          "#f2bdb0",
+          "#fbe9e5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Gloock. Hero claim (clamp(56px, 16vw, 88px) under 760px); closing call to action runs clamp(56px, 7vw, 108px). Sentence case, level."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Gloock. One section title per band."
+      },
+      "title-display": {
+        "displayName": "Title Display",
+        "purpose": "Gloock. Title-line names; sleeve titles run clamp(34px, 3.8vw, 64px)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Hanken Grotesk. Liner-note headings (22px); form heading 26px; sent confirmation 30px."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hanken Grotesk. The one plain sentence under the hero claim, max 32ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy, max 52ch; 17px under 760px."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button and nav call-to-action labels."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sleeve catalogue numbers; field labels 15px; footer heads 13px. Sentence case, never tracked caps."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sleeve-lift",
+        "value": "0 24px 48px -24px rgba(12,12,12,.45)",
+        "purpose": "Sleeve hover only, paired with a 6px rise. Soft, offset downward, never hard-edged."
+      },
+      {
+        "name": "ink-outline",
+        "value": "inset 0 0 0 2px var(--ink)",
+        "purpose": "Hover state of a solid pill button: it empties to an outline of its own ink (gold variant on black). A border substitute, not elevation."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 0 0 2px var(--gold)",
+        "purpose": "Focus ring on inputs inside the black form panel."
+      }
+    ],
+    "textures": [
+      {
+        "name": "halftone-screen",
+        "value": "radial-gradient(circle, rgba(12,12,12,.32) 0 1px, transparent 1.4px) 0 0 / 4px 4px, mix-blend-mode: multiply",
+        "purpose": "Fine dot screen over duotone photographs, matching the wordmark's native halftone texture."
+      },
+      {
+        "name": "duotone",
+        "value": "filter: grayscale(1) contrast(1.15) brightness(1.02); mix-blend-mode: multiply over the field colour",
+        "purpose": "Every photograph and video, multiplied into gold or black. Photo figures (hero, liner notes 4:3, closing band 16:10) also carry the halftone screen."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The only easing curve; ease-out-expo for every transition and the hero entrance."
+      },
+      {
+        "name": "button-state",
+        "value": "0.25s",
+        "purpose": "Button fill, colour and press; arrow slides 4px over 0.3s."
+      },
+      {
+        "name": "line-reversal",
+        "value": "0.45s scaleY from bottom",
+        "purpose": "Rounded gold band rising behind a hovered or open title line; detail opens over 0.5s."
+      },
+      {
+        "name": "sleeve-lift",
+        "value": "0.5s translateY(-6px) + sleeve-lift shadow",
+        "purpose": "Sleeve hover."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "pull 0.9s, settle 1s at 0.15s, rise 0.8s at 0.45s",
+        "purpose": "The one authored moment: founder photograph slides in, claim settles 14px upward, lede and actions rise. Only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "1100px"
+      },
+      {
+        "name": "sm",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid black pill on the gold field; empties to an outline on hover.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Start a project <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h14M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: .6em; background: #0c0c0c; color: #caa75c; font: 600 17px/1 'Hanken Grotesk', 'Helvetica Neue', sans-serif; padding: 18px 26px; border: 0; border-radius: 999px; text-decoration: none; cursor: pointer; transition: background-color .25s cubic-bezier(.16,1,.3,1), color .25s cubic-bezier(.16,1,.3,1), transform .25s cubic-bezier(.16,1,.3,1); } .ds-btn svg { width: 18px; height: 18px; transition: transform .3s cubic-bezier(.16,1,.3,1); } .ds-btn:hover { background: transparent; color: #0c0c0c; box-shadow: inset 0 0 0 2px #0c0c0c; } .ds-btn:hover svg { transform: translateX(4px); } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 3px solid #0c0c0c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Button on Black",
+      "kind": "button",
+      "refersTo": "button-on-ink",
+      "description": "The inverse pill for black bands and the form panel.",
+      "html": "<div class=\"ds-ink\"><button class=\"ds-btn-ink\" type=\"button\">Send it <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h14M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\"/></svg></button></div>",
+      "css": ".ds-ink { background: #0c0c0c; padding: 32px; } .ds-btn-ink { display: inline-flex; align-items: center; gap: .6em; background: #caa75c; color: #0c0c0c; font: 600 17px/1 'Hanken Grotesk', 'Helvetica Neue', sans-serif; padding: 18px 26px; border: 0; border-radius: 999px; cursor: pointer; transition: background-color .25s cubic-bezier(.16,1,.3,1), color .25s cubic-bezier(.16,1,.3,1); } .ds-btn-ink svg { width: 18px; height: 18px; transition: transform .3s cubic-bezier(.16,1,.3,1); } .ds-btn-ink:hover { background: transparent; color: #caa75c; box-shadow: inset 0 0 0 2px #caa75c; } .ds-btn-ink:hover svg { transform: translateX(4px); } .ds-btn-ink:focus-visible { outline: 3px solid #caa75c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "Black wordmark on gold, plain links, compact black pill call to action last.",
+      "html": "<header class=\"ds-nav\"><svg class=\"ds-mark\" viewBox=\"4 0 329.38 48\" aria-label=\"Avocado Digital\"><polygon points=\"4.00,44.00 48.00,44.00 32.29,4.00 19.71,4.00\"/><polygon points=\"46.79,4.00 90.79,4.00 73.86,44.00 63.71,44.00\"/><circle cx=\"115.98\" cy=\"24\" r=\"21\"/><path d=\"M182.18 4H168.98A22.00 20 0 0 0 168.98 44H182.18Z\"/><polygon points=\"192.18,44.00 236.18,44.00 220.47,4.00 207.90,4.00\"/><path d=\"M246.18 4H259.38A22.00 20 0 0 1 259.38 44H246.18Z\"/><circle cx=\"312.38\" cy=\"24\" r=\"21\"/></svg><nav><a href=\"#\">What we build</a><a href=\"#\">Work</a><a href=\"#\">How we work</a><a class=\"ds-nav-cta\" href=\"#\">Start a project</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #caa75c; color: #0c0c0c; padding: 24px 32px; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; } .ds-mark { width: 180px; height: auto; fill: #0c0c0c; } .ds-nav nav { display: flex; gap: 28px; align-items: center; } .ds-nav a { color: inherit; font-weight: 500; font-size: 16px; text-decoration: none; text-underline-offset: .22em; } .ds-nav a:hover { text-decoration: underline; } .ds-nav a:focus-visible { outline: 3px solid #0c0c0c; outline-offset: 3px; } .ds-nav .ds-nav-cta { background: #0c0c0c; color: #caa75c; padding: 11px 18px; border-radius: 999px; } .ds-nav .ds-nav-cta:hover { background: transparent; color: #0c0c0c; box-shadow: inset 0 0 0 2px #0c0c0c; text-decoration: none; }"
+    },
+    {
+      "name": "Title Line",
+      "kind": "custom",
+      "refersTo": "title-line",
+      "description": "Track-listing control on black: a 12px-rounded gold band rises from the bottom and reverses the row to black on hover or when open.",
+      "html": "<ul class=\"ds-lines\"><li class=\"ds-line is-active\"><button class=\"ds-line-btn\" type=\"button\" aria-expanded=\"true\"><span class=\"ds-line-name\">Workflow software</span><span class=\"ds-line-sum\">Internal tools that fit the way your business actually runs.</span></button></li><li class=\"ds-line\"><button class=\"ds-line-btn\" type=\"button\" aria-expanded=\"false\"><span class=\"ds-line-name\">Strategy</span><span class=\"ds-line-sum\">Decide what to build, what to buy and what to leave alone.</span></button></li></ul>",
+      "css": ".ds-lines { list-style: none; margin: 0; padding: 24px; background: #0c0c0c; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; } .ds-line { border-top: 1px solid rgba(202,167,92,.35); border-bottom: 1px solid rgba(202,167,92,.35); margin-top: -1px; } .ds-line-btn { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px; align-items: center; padding: 22px 18px; position: relative; } .ds-line-btn::before { content: ''; position: absolute; inset: 0; background: #caa75c; border-radius: 12px; transform: scaleY(0); transform-origin: bottom; transition: transform .45s cubic-bezier(.16,1,.3,1); } .ds-line-btn > * { position: relative; } .ds-line-name { font-family: 'Gloock', Georgia, serif; font-weight: 400; letter-spacing: -.02em; line-height: .92; font-size: 44px; color: #caa75c; transition: color .3s; } .ds-line-sum { color: #d9c79c; font-size: 16px; transition: color .3s; } .ds-line.is-active .ds-line-btn::before, .ds-line-btn:hover::before { transform: scaleY(1); } .ds-line.is-active .ds-line-name, .ds-line.is-active .ds-line-sum, .ds-line-btn:hover .ds-line-name, .ds-line-btn:hover .ds-line-sum { color: #0c0c0c; } .ds-line-btn:focus-visible { outline: 3px solid #caa75c; outline-offset: -3px; }"
+    },
+    {
+      "name": "Sleeve",
+      "kind": "card",
+      "refersTo": "sleeve",
+      "description": "Rounded square proof object in the white room: catalogue number top-left, sentence-case display title, meta opposite, duotone image cropped hard to an edge; lifts with a soft shadow on hover.",
+      "html": "<div class=\"ds-room\"><a class=\"ds-sleeve\" href=\"#\"><span class=\"ds-photo\"></span><span class=\"ds-session\">AVO 01 · Product</span><span class=\"ds-sleeve-title\">LEX<br>Phone</span><span class=\"ds-sleeve-meta\"><b>In market</b>The phone system for Australian law firms.</span></a></div>",
+      "css": ".ds-room { background: #ffffff; padding: 32px; } .ds-sleeve { position: relative; display: block; width: 360px; aspect-ratio: 1 / 1; overflow: hidden; background: #0c0c0c; color: #caa75c; border-radius: 20px; text-decoration: none; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; transition: transform .5s cubic-bezier(.16,1,.3,1), box-shadow .5s cubic-bezier(.16,1,.3,1); } .ds-sleeve:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -24px rgba(12,12,12,.45); } .ds-sleeve:focus-visible { outline: 3px solid #0c0c0c; outline-offset: 3px; } .ds-photo { position: absolute; top: 0; right: 0; width: 46%; height: 100%; background: #caa75c radial-gradient(circle, rgba(12,12,12,.32) 0 1px, transparent 1.4px) 0 0 / 4px 4px; } .ds-session { position: absolute; left: 6%; top: 6%; font-size: 14px; font-weight: 600; } .ds-sleeve-title { position: absolute; left: 6%; bottom: 8%; font-family: 'Gloock', Georgia, serif; font-weight: 400; letter-spacing: -.02em; line-height: .92; font-size: 48px; } .ds-sleeve-meta { position: absolute; left: 6%; top: 18%; max-width: 40%; font-size: 14px; line-height: 1.45; color: #d9c79c; } .ds-sleeve-meta b { display: block; color: #caa75c; font-size: 16px; margin-bottom: 2px; }"
+    },
+    {
+      "name": "Field Sleeve",
+      "kind": "card",
+      "refersTo": "sleeve-field",
+      "description": "Pressed Gold sleeve with black type, reading as an object in the white room.",
+      "html": "<div class=\"ds-room-f\"><a class=\"ds-sleeve-f\" href=\"#\"><span class=\"ds-session-f\">AVO 02 · Product</span><span class=\"ds-title-f\">Call<br>Concierge</span></a></div>",
+      "css": ".ds-room-f { background: #ffffff; padding: 32px; } .ds-sleeve-f { position: relative; display: block; width: 300px; aspect-ratio: 1 / 1; background: #b8954b; color: #0c0c0c; border-radius: 20px; text-decoration: none; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; transition: transform .5s cubic-bezier(.16,1,.3,1), box-shadow .5s cubic-bezier(.16,1,.3,1); } .ds-sleeve-f:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -24px rgba(12,12,12,.45); } .ds-sleeve-f:focus-visible { outline: 3px solid #0c0c0c; outline-offset: 3px; } .ds-session-f { position: absolute; left: 6%; top: 6%; font-size: 14px; font-weight: 600; } .ds-title-f { position: absolute; left: 6%; bottom: 8%; font-family: 'Gloock', Georgia, serif; font-weight: 400; letter-spacing: -.02em; line-height: .92; font-size: 42px; }"
+    },
+    {
+      "name": "Photo Figure",
+      "kind": "custom",
+      "refersTo": "photo-figure",
+      "description": "Real studio photograph in a 20px-rounded gold well: grayscale multiplied into gold with the halftone dot screen.",
+      "html": "<div class=\"ds-band\"><figure class=\"ds-figure\"><span class=\"ds-figure-img\"></span></figure></div>",
+      "css": ".ds-band { background: #0c0c0c; padding: 32px; } .ds-figure { position: relative; margin: 0; width: 360px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 20px; background: #caa75c; isolation: isolate; } .ds-figure-img { position: absolute; inset: 0; background: linear-gradient(135deg, #222 0%, #999 55%, #444 100%); filter: grayscale(1) contrast(1.15) brightness(1.02); mix-blend-mode: multiply; } .ds-figure::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle, rgba(12,12,12,.32) 0 1px, transparent 1.4px) 0 0 / 4px 4px; mix-blend-mode: multiply; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Lacquer well with 10px corners inside the 20px black form panel; gold border and ring on focus.",
+      "html": "<div class=\"ds-form\"><label class=\"ds-label\" for=\"ds-name\">Your name</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"Jane Citizen\"></div>",
+      "css": ".ds-form { background: #0c0c0c; padding: 32px; border-radius: 20px; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; } .ds-label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 7px; color: #caa75c; } .ds-input { width: 100%; font: 400 17px/1.4 'Hanken Grotesk', 'Helvetica Neue', sans-serif; color: #caa75c; background: #1a1710; border: 1px solid rgba(202,167,92,.45); border-radius: 10px; padding: 14px 15px; caret-color: #caa75c; } .ds-input::placeholder { color: #a08f69; } .ds-input:hover { border-color: #caa75c; } .ds-input:focus { outline: none; border-color: #caa75c; box-shadow: 0 0 0 2px #caa75c; } .ds-input:user-invalid { border-color: #e7836b; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Session Sleeve",
+    "overview": "Every surface is a record sleeve with the builders on the cover. A flat gold field owns the opening and the close; black arrives in whole bands and solid objects; the work sits in a clean white room so the products read like shipped software rather than signage. Photography is real studio photography of the people who build the work, pushed through a black-and-gold duotone and cropped hard to one edge of its frame. Two voices, both sentence case: a high-contrast serif (Gloock) for every display role, and a precise grotesk (Hanken Grotesk) for reading, labels, buttons and forms.\n\nThe system was steered here deliberately. An earlier pressing set condensed heavy caps on a fixed tilt with square corners everywhere, and read as construction signage; the user asked for \"less construction company, more software company\". The tilt and the caps are gone, objects took soft corners, and the work moved into a white room. The display voice was then chosen by the user in a live variant session: Gloock, a high-contrast serif at its single weight, replacing the semibold grotesk display. The gold field, black ink, duotone and the sleeve metaphor survive unchanged. Proof is still presented as numbered sessions (sleeves with a catalogue number in the corner), and controls still behave like title lines on a track listing that reverse out of their band. The binding gold geometric wordmark sits in black on gold and in gold on black.\n\nDensity is low and confident: big gutters, generous section rhythm, one claim per band. Motion is reserved; the hero has one authored entrance (the founder photograph slides in, the claim settles upward), and everything else is state feedback.",
+    "keyCharacteristics": [
+      "Three rooms: gold field, black bands, and one white room for the work.",
+      "Gloock (400, -0.02em, 0.92) for every display role; Hanken Grotesk for everything read, labelled or pressed. All sentence case. Nothing is tilted.",
+      "Real studio photography in a black-and-gold duotone, cropped hard to a frame edge, with a fine halftone dot screen.",
+      "Softly rounded objects (20px sleeves and form, 12px fill bands, 10px inputs) and fully round pill buttons.",
+      "Flat at rest; sleeves lift with a soft offset shadow on hover.",
+      "Numbered sessions (catalogue marks) as the proof device."
+    ],
+    "rules": [
+      {
+        "name": "The Tinted Secondary Rule",
+        "body": "Secondary text takes a tint of the room it sits in: Tobacco on gold, Parchment Gold on black, Graphite on white. Never a cool or neutral grey.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Rooms Rule",
+        "body": "A band is gold, black or white, flat and full-bleed. Gold opens and closes the page; white is reserved for showing work; black carries the explaining bands, the form and the footer. No tints between rooms, no gradient fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Gloock sets display roles only (hero, section headlines, title-line names, sleeve titles, the closing call). Reading text, labels, buttons, nav and form text are always Hanken Grotesk. The serif never drops to body or label size, and display is never bolded; Gloock has one weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Every role, display included, is sentence case. No uppercase transforms, no tracked-out caps labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Level Line Rule",
+        "body": "Nothing is rotated. Titles, labels and controls sit on the horizontal.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Until Touched Rule",
+        "body": "Surfaces carry no shadow at rest. Only a hovered sleeve casts one; buttons answer hover by emptying to an outline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open and close the page on the gold field (#caa75c), carry explanation on black, and show work in the white room.",
+      "Do set every display role in Gloock 400, sentence case, -0.02em tracking, 0.92 line-height, level; set everything else in Hanken Grotesk.",
+      "Do use real studio photographs of the people and the work, push every one through the duotone (grayscale, contrast 1.15, multiplied into the field) with the halftone screen, and crop it hard to an edge of its frame.",
+      "Do tint secondary text from its room: Tobacco (#3a2e14) on gold, Parchment Gold (#d9c79c) on black, Graphite (#4a4a46) on white.",
+      "Do use the four corner steps exactly: 20px objects, 12px fill bands, 10px inputs, pill buttons.",
+      "Do present work and products as numbered sleeves in the unequal 12-column crate.",
+      "Do make controls reverse out of their band (gold fill on black, black fill on gold) for hover and active.",
+      "Do keep the hero entrance as the one authored motion moment and honour reduced motion."
+    ],
+    "donts": [
+      "Don't set display type in condensed caps or rotate any text; that read as construction signage and was removed at the user's request.",
+      "Don't use gradients as fills, glows, or shadows at rest. The halftone dot screen and the drawn select chevron are the only gradient-built marks, and both are texture or glyph, not fill.",
+      "Don't introduce a cool grey or a new accent hue; validation red is the only exception.",
+      "Don't build rows of equal service cards or chip tags; use title lines and sleeves. Pills are for buttons only.",
+      "Don't show colour photography raw; duotone or nothing.",
+      "Don't replace or recolour the geometric wordmark beyond black on gold and gold on black."
+    ]
+  }
+}
