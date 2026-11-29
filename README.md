@@ -15,7 +15,7 @@ Bespoke software, curated technology and strategy for Australian small business 
 
 - **[LEX Phone](https://lexphone.com.au)** — the phone system for Australian law firms: a business phone for each team member, a business line routed to anyone on the team or your answering service, conversational voicemail, AI call notes filed to the matter in Smokeball and Clio, and firm-wide analytics
 - **[Call Concierge](https://callconcierge.com.au)** — live Australian new-client intake for law firms, connected to LEX Phone
-- **[SocialReels](https://socialreels.ai)** — short-form video for small business (private beta)
+- **[SocialReels](https://socialreels.ai)** — AI-assisted weekly social media content for one or many businesses, turning the week's thoughts into brand-consistent reels and posts (private beta)
 
 ## About the studio
 

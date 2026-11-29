@@ -10,7 +10,7 @@ web
 
 Australian small and medium business owners and operators who are losing time to manual work, spreadsheets, or a stack of tools that don't talk to each other, and who are weighing whether to commission custom software or strategy help. They are not technical buyers; they are judging whether this studio understands their business and can be trusted with it.
 
-Secondary audiences (served by their own product sites, linked from here): Australian law firms (LEX Phone, Call Concierge, LEX Waypoint), small businesses wanting short-form video (SocialReels).
+Secondary audiences (served by their own product sites, linked from here): Australian law firms (LEX Phone, Call Concierge, LEX Waypoint), businesses, or people running several of them, who want weekly AI-assisted, brand-consistent social media content (SocialReels).
 
 ## Product Purpose
 
