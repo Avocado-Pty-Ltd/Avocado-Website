@@ -122,7 +122,27 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   display: flex; flex-direction: column; justify-content: flex-end;
   padding: 140px var(--edge) clamp(56px, 7vh, 88px) clamp(28px, 4vw, 64px);
 }
-.hero-title { font-size: clamp(72px, 9.6vw, 148px); margin: 0 0 clamp(36px, 5vh, 60px) -.03em; }
+.hero-title-row {
+  display: flex; align-items: flex-end; gap: .2em;
+  font-size: clamp(72px, 9.6vw, 148px);
+  margin: 0 0 clamp(36px, 5vh, 60px) -.03em;
+}
+.hero-title { font-size: 1em; margin: 0; }
+/* Instagram mark: an outline drawn at the serif's stem weight, sized to one line of the claim
+   and sitting on the baseline of "software."; reverses to gold-on-black like the other controls */
+.hero-ig {
+  flex: none; display: block; width: .84em; height: .84em; margin-bottom: .08em;
+  color: var(--ink); border-radius: .2em;
+  transition: transform .5s var(--ease);
+}
+.hero-ig svg { width: 100%; height: 100%; overflow: visible; }
+.hero-ig svg * { fill: none; stroke: currentColor; stroke-width: 2.3; transition: fill .3s var(--ease), stroke .3s var(--ease); }
+.hero-ig .ig-dot { fill: currentColor; stroke: none; }
+.hero-ig:hover { transform: rotate(-6deg) scale(1.04); }
+.hero-ig:hover .ig-frame { fill: var(--ink); }
+.hero-ig:hover circle { stroke: var(--gold); }
+.hero-ig:hover .ig-dot { fill: var(--gold); }
+.hero-ig:focus-visible { outline-offset: 6px; }
 .hero-lede { font-size: clamp(20px, 1.6vw, 24px); line-height: 1.5; max-width: 32ch; margin: 0 0 32px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: center; }
 .hero-actions .textlink { font-size: 17px; }
@@ -315,6 +335,7 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 @media (prefers-reduced-motion: no-preference) {
   .js .hero-photo { animation: pull .9s var(--ease) both; }
   .js .hero-title { animation: settle 1s .15s var(--ease) both; }
+  .js .hero-ig { animation: settle 1s .3s var(--ease) both; }
   .js .hero-lede, .js .hero-actions { animation: rise .8s .45s var(--ease) both; }
   @keyframes pull { from { transform: translateX(-4%); } to { transform: none; } }
   @keyframes settle { from { transform: translateY(14px); } to { transform: none; } }
@@ -341,7 +362,7 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .hero-copy { grid-column: 1; padding: 56px var(--edge) 56px; }
   .site-head { position: relative; left: 0; order: -1; padding: 18px var(--edge); background: var(--gold); grid-column: 1; }
   .site-nav a:not(.nav-cta) { display: none; }
-  .hero-title { font-size: clamp(56px, 16vw, 88px); margin-bottom: 32px; }
+  .hero-title-row { font-size: clamp(56px, 16vw, 88px); margin-bottom: 32px; }
   .sleeves { grid-template-columns: 1fr; }
   .sleeve:nth-child(n) { grid-column: 1; aspect-ratio: 1 / 1; }
   .sleeve.is-waypoint { order: -1; }
